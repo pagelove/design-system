@@ -579,3 +579,17 @@
 - Plan: Compile and execute the root and five design Swift/Kotlin dictionaries on a hosted Ubuntu runner. Compare every emitted key/value and supported mode against each generated JSON export; retain compiler versions, source hashes and execution results. Add a dedicated read-only workflow and reusable validator. No native UI framework support is implied.
 - Scope: scripts/check-native.mjs, .github/workflows/native.yml and this audit log. Keep personal acceptance records and the verification inventory ignored. Use a test branch without creating contribution/security submissions.
 - Verification: Pending local syntax/preparation and existing generation/core/external checks, then actual hosted compiler execution. Preserve design values and browser baselines.
+
+## DS-058 — Native acceptance result and documentation follow-up plan
+
+- Actor: Codex. UTC recorded in the compiler receipt for run 46531766972 (2026-11-30).
+- Plan reference: DS-057. Result: Hosted Swift 6.4.3 and Kotlin/JVM 2.4.21 with Java 17 compiled all six dictionaries and passed 18 executions comparing 6,498 runtime values to their JSON exports. The tested commit is cf661ba847a2e4181bc3646b09c5214b55aee6c9.
+- Evidence: https://github.com/pagelove/design-system/actions/runs/46531766972 (native-export-evidence artifact). Existing local build/core/external checks also passed. The separate hosted browser run is pending at this entry.
+- Follow-up plan before edits: Correct the obsolete uncompiled-format statement in docs/formats.md, describe how to run the native check, and regenerate dependent guidance. These are dictionary compilation/runtime checks, not SwiftUI/Compose integration, native unit conversion or device acceptance. No design or UI changes.
+
+## DS-059 — Native format documentation reconciled
+
+- UTC: 2026-11-30T23:10:33.5012028Z. Actor: Codex. Plan reference: DS-058.
+- Change: Corrected the uncompiled-dictionary statement, documented the executable acceptance command and its limits, and rebuilt all dependent LLM/skill contexts.
+- Verification: Build, core and external checks passed after the documentation change. The prior code revision's hosted Verify collection run 46531767074 passed all 321 browser cases, including the unchanged Linux visual baselines. No UI, canonical token, exported dictionary or browser-test input changed in this documentation batch.
+- Limits: This test branch is not merged. Private manual/external acceptance and independent-agent findings remain in the ignored verification inventory; they are not represented as universal support or accessibility conformance.
