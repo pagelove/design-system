@@ -6,7 +6,7 @@ This guide describes the shared Classic baseline and the original reference prof
 
 Make the task readable before adding visual emphasis. Pair editorial headings with precise controls and code. Keep structure visible through spacing, neutral dividers and meaningful labels. Give each task one clear primary next step. Use concrete language and show the state the application actually knows.
 
-Cards and boxes use neutral borders without colored side rails. Functional error/focus/selection outlines on controls are allowed; decorative panel borders are not. Use ordinary action text or meaningful icons instead of decorative northeast arrows.
+The collection's default direction uses neutral card borders without colored side rails, with ordinary action text or meaningful icons instead of decorative northeast arrows. Functional error/focus/selection outlines communicate state. Preserve these aesthetic defaults during refinement; use the [customization rules](designs.md#refine-select-or-customize) for an explicitly different brief. Color must not be the only way to understand a state.
 
 ## Default app library
 
@@ -39,6 +39,8 @@ The console grid retains 16px gutters and margins: 4 columns at 320–479px, 8 a
 ## Motion
 
 Published defaults: hover 300ms, exit 500ms, skeleton 1s and spin 800ms; standard easing is ease-in-out. Preserve content while status changes and avoid animating every section. The original exit pattern fades and blurs in place before closing the gap; urgent instructions must stay present long enough to read. The recommended app layer disables decorative animation for reduced motion, including the source library's slower-but-continuing spinner. Keep visible loading text when motion stops.
+
+For current app feedback, use the selected design's appearance duration and [motion implementation guidance](polish.md#motion-implementation). Keep transitions property-specific, preserve native reading/task scrolling, and provide complete resting and reduced-motion states. These historical source values do not override that app contract.
 
 ## Optional profiles
 

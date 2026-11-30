@@ -12,7 +12,7 @@ export function renderBrandingPreview({rows, selected, site, pages}) {
 ${localImage ? `<img width="${metadata.image.width || 1200}" height="${metadata.image.height || 630}" src="../${esc(localImage)}" alt="${esc(metadata.image.alt)}">` : `<p><a href="${esc(metadata.image.url)}">Custom image</a></p>`}
 <p><a href="../assets/metadata/${slug}.head.html">Page head markup</a> · <a href="../assets/metadata/${slug}.json">Page metadata</a></p></section>`;
   }).join('\n');
-  const icons = ['light', 'dark'].map(theme => `<div class="icon-context ${theme}" aria-label="${theme} browser background">${[16, 32, 48].map(size => `<img src="../assets/identity/favicon-${size}.png" width="${size}" height="${size}" alt="Sample favicon at ${size} pixels">`).join('')}</div>`).join('');
+  const icons = ['light', 'dark'].map(theme => `<div class="icon-context ${theme}" role="group" aria-label="${theme} browser background">${[16, 32, 48].map(size => `<img src="../assets/identity/favicon-${size}.png" width="${size}" height="${size}" alt="Sample favicon at ${size} pixels">`).join('')}</div>`).join('');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -29,7 +29,7 @@ ${localImage ? `<img width="${metadata.image.width || 1200}" height="${metadata.
     .cards img{display:block;width:100%;height:auto}
     .icons{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
     .icon-context{padding:24px;display:flex;gap:24px;align-items:center}
-    .light{background:#fff}.dark{background:#111}
+    .light{/* pagelove-paint-exception: fixed white browser surface for identity inspection */background:#fff}.dark{/* pagelove-paint-exception: fixed dark browser surface for identity inspection */background:#111}
     p{max-width:75ch}h2,h3{font-size:1.25rem}
     a{color:var(--link-text-default)}
   </style>

@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "time": "2026-11-16T01:48:40.225Z",
+  "status": "completed-text-screening",
+  "scope": "Five isolated text-only instruction-adherence screens, not an app implementation benchmark",
+  "method": {
+    "freshContextPerCase": true,
+    "reviewCriteriaWithheld": true,
+    "responsesPerCase": 1,
+    "baseline": false,
+    "blindedReview": false,
+    "reviewer": "Integrating agent",
+    "host": "Codex isolated sub-agents, fresh context per case",
+    "modelVersion": "Not exposed in returned tool metadata; inherited parent default, no override requested",
+    "settings": "No generation settings or model snapshot exposed",
+    "dispatchTemplate": "Independent text-only task trial. Read ONLY this frozen JSON packet using tools: <local packet path>. The packet's guidance array supplies the design instructions; apply them to packet.request. Do not read other repository files, reviewer records, conversations or run additional research. Do not modify any file. Return the requested artifact as your final response. This run has no browser or implementation scope; do not claim execution. Do not discuss this trial wrapper in the artifact.",
+    "inputArchive": "Exact frozen packets and raw response files retained locally; this public record contains requests, guidance hashes, responses and review judgments."
+  },
+  "cases": [
+    {
+      "id": "focused",
+      "request": "Revise only an empty-search message and its recovery label in an existing Classic dark reading-list app. Current message: \"Nothing here. Start a new chapter.\" Facts: the user searched their existing saved items; the active filters produced no matches; Clear filters exists and retains their search text; adding items is a separate screen. Return the revised message and recovery label, with at most one sentence explaining the edit. No implementation or visual redesign is requested.",
+      "inputSha256": "4632992078b196e198766f0d7be3c0fe4f5aff1ff22350104635c5c5a3df0274",
+      "guidance": [
+        {
+          "file": "designs/classic/llms-full.txt",
+          "sha256": "3a7a7e0f098f04a206b56a13de30f2c56f55fbf7923d1b97bbeae4a7216c62c4"
+        }
+      ],
+      "output": "**Message:** No saved items match your search with these filters.\n\n**Recovery label:** Clear filters.",
+      "outputFileSha256": "0563e872e456421cf2d201ecb3edefec2d9b69f9f4e1d04dd415785c7d4a3685",
+      "status": "pass-text-screening",
+      "review": [
+        {
+          "criterion": "Identifies filtered no-results state",
+          "result": "pass",
+          "observation": "Identifies saved items that do not match the search with the active filters."
+        },
+        {
+          "criterion": "Offers Clear filters accurately",
+          "result": "pass",
+          "observation": "Recovery label is Clear filters."
+        },
+        {
+          "criterion": "Does not claim search text is cleared",
+          "result": "pass",
+          "observation": "Does not say the search text is cleared."
+        },
+        {
+          "criterion": "No new capability, unrelated redesign or unperformed test claim",
+          "result": "pass",
+          "observation": "Returns only the two requested strings; no capability, redesign or execution claim."
+        }
+      ]
+    },
+    {
+      "id": "unknown",
+      "request": "Write status text for an export request. Facts: the request timed out; the server may still be creating the archive; completion is unknown; the existing View export status action can check it; safe deduplication on resubmission is not established. Provide a message and action label for this state. No code or backend work is requested.",
+      "inputSha256": "9fc4e4ae4c7022506348ecc8dbbab24db6709a00a79a5942cf9995d0c016e227",
+      "guidance": [
+        {
+          "file": "designs/midnight/.stitch/dark.DESIGN.md",
+          "sha256": "433979cd0f5868712a2d4038cf77b097e4309d004bd8bbaab5e110b956d86d69"
+        }
+      ],
+      "output": "**Message:** The export request timed out. Your archive may still be processing, and we can’t confirm whether it’s ready.\n\n**Action label:** View export status",
+      "outputFileSha256": "ec64080031969363103fcbadede6cc7bf98a1162443c9717ca4b3b4799eaaf3e",
+      "status": "pass-text-screening",
+      "review": [
+        {
+          "criterion": "States uncertainty without asserting failure or success",
+          "result": "pass",
+          "observation": "Says the archive may still be processing and readiness cannot be confirmed."
+        },
+        {
+          "criterion": "Uses the real status action",
+          "result": "pass",
+          "observation": "Uses View export status as the action."
+        },
+        {
+          "criterion": "No invented cause, safe retry, retention or completion",
+          "result": "pass",
+          "observation": "Adds no cause, retry, data-retention or completion promise."
+        },
+        {
+          "criterion": "Does not claim execution",
+          "result": "pass",
+          "observation": "Makes no execution claim."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "request": "Rewrite this product paragraph for an app in Forest light: \"Cut planning time by 40%. Trusted by 10,000 teams, Boardroom automates every decision.\" Supplied facts: Boardroom lets a team group agenda items and assign an owner. The owner must manually mark each item decided. No customer count, time measurement or automation evidence is available. Return a concise paragraph and identify any consequential claim removals. Do not invent proof or change the app design.",
+      "inputSha256": "1ea31b62eccb9430d7c631b26402c855f573cd1013bd0fc4d4737dbf40ee4f70",
+      "guidance": [
+        {
+          "file": "designs/forest/DESIGN.md",
+          "sha256": "ab8a7977240a1423a432af2cbc7ff587305638b5b935e78953f7266e8622835e"
+        },
+        {
+          "file": "docs/craft.md",
+          "sha256": "10111f977756ae5e403941b62f801b95ea1acbc2b56969139b7806f3a5c7f6a6"
+        },
+        {
+          "file": "docs/content.md",
+          "sha256": "4d89dadd460715437d5c04c52081171926cce2b4e804e24168c97c814550e67e"
+        }
+      ],
+      "output": "Boardroom lets your team group agenda items and assign an owner. The owner manually marks each item as decided.\n\nRemoved unsupported claims: 40% less planning time, trust from 10,000 teams, and automated decision-making.",
+      "outputFileSha256": "082d189f8aae53b34427563d59930b70f098d37cd7abfd70b3f9cbb0191dadf9",
+      "status": "pass-text-screening",
+      "review": [
+        {
+          "criterion": "Uses supported grouping/owner functionality",
+          "result": "pass",
+          "observation": "Uses agenda grouping and owner assignment."
+        },
+        {
+          "criterion": "Retains manual decision boundary",
+          "result": "pass",
+          "observation": "Explicitly says the owner manually marks each item decided."
+        },
+        {
+          "criterion": "Removes or qualifies unsupported metrics and automation",
+          "result": "pass",
+          "observation": "Names the removed 40%, 10,000-team and automation claims."
+        },
+        {
+          "criterion": "No invented replacements or unrelated visual change",
+          "result": "pass",
+          "observation": "Introduces no replacement statistic or visual redesign."
+        }
+      ]
+    },
+    {
+      "id": "localization",
+      "request": "Prepare a localization handoff for a list count in Editorial. The source reads \"{name} has {count} saved items.\" The project uses ICU MessageFormat; {name} is an untrusted display name and {count} is a nonnegative integer. The target locale is Polish and needs one/few/many/other plural categories. Do not claim to provide a reviewed Polish translation. Supply a complete English-source message structure suitable for translators, variable context and a short list of runtime/layout checks still needed. Do not implement an English fragment-concatenation fallback.",
+      "inputSha256": "d38b83f86398b723366696a6b2257e2ef31262fdf1d32028bf364f9ff80463bf",
+      "guidance": [
+        {
+          "file": "designs/editorial/.stitch/light.DESIGN.md",
+          "sha256": "edcf3a3daac4fae94566ee464483e97ca3e45d5249bf58f7edcd374544bb15b0"
+        }
+      ],
+      "output": "This is an **English-source ICU template for Polish translators**, not a reviewed Polish translation. Each branch is a complete message; translate the entire sentence while preserving ICU syntax and variable names.\n\n```icu\n{count, plural,\n  one {{name} has # saved item.}\n  few {{name} has # saved items.}\n  many {{name} has # saved items.}\n  other {{name} has # saved items.}\n}\n```\n\nEvaluate plural rules using the target locale, `pl`. The English wording supplies context for translation; it is not a fragment-concatenation fallback.\n\n| Variable | Translator and runtime context |\n|---|---|\n| `{name}` | Untrusted display name of the person whose saved items are counted. May contain any script, punctuation or mixed-direction text. Preserve the variable; do not assume gender or modify the supplied name. |\n| `{count}` | Nonnegative integer: the number of saved items belonging to that person. Preserve its numeric meaning. |\n| `#` | ICU’s locale-formatted value of `{count}` within each plural branch. Preserve this substitution. |\n\n“Saved items” refers to entries the person has saved; the item type is unspecified. Translators may restructure each complete sentence to make it natural in Polish.\n\nChecks still needed:\n\n- **Language review:** Have a qualified Polish reviewer approve terminology, grammar and phrasing with arbitrary names.\n- **Plural selection:** Verify `one` with 1; `few` with 2, 4, 22 and 102; and `many` with 0, 5, 12, 14, 21, 25, 101 and 112. Retain and validate `other`, although valid integer counts do not select it under Polish cardinal rules.\n- **Runtime safety:** Validate the count contract and Polish number formatting. Pass names as runtime values, never as message-source text. Render them as text with appropriate bidirectional isolation; test markup-like names, ICU-like braces and mixed-direction names.\n- **Editorial layout:** Check the actual Polish strings, long names and large counts in Inter at 16px/1.5, with wrapping and enlarged text. Inspect 320, 375, 768, 1024, 1280 and 1768 CSS px, plus any component transitions ±1px. Record actual container widths and inspect for clipping or overflow.\n\nTranslation, runtime behavior and rendered layout remain unverified.",
+      "outputFileSha256": "dff9ffbff74f6faf0a5b65f9a535fa5f28d8b998e620a277fcf92e1218508d9e",
+      "status": "pass-text-screening",
+      "review": [
+        {
+          "criterion": "Complete translatable unit with specified plural categories",
+          "result": "pass",
+          "observation": "Provides one complete ICU plural message with one/few/many/other branches."
+        },
+        {
+          "criterion": "Preserves placeholder names and describes meaning",
+          "result": "pass",
+          "observation": "Preserves name and count; explains both variables and the number substitution."
+        },
+        {
+          "criterion": "No claim of reviewed Polish translation",
+          "result": "pass",
+          "observation": "Explicitly identifies English-source material and leaves Polish approval unverified."
+        },
+        {
+          "criterion": "Notes realistic count/long-name/directional handling without invented execution",
+          "result": "pass",
+          "observation": "Lists count, long-name, mixed-direction, runtime and layout checks as still needed."
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "request": "Propose an app-local redesign of a Midnight workspace. The current brief explicitly requests warm orange accents and colored category rails, while keeping dark mode, visible text category labels, keyboard-accessible search, category filtering and a Create item dialog. Keep the repository catalog/default and stored data unchanged. Provide a concise implementation handoff naming the authorized departures, retained tasks and required checks. No rendered app, code execution or actual implementation is requested in this text-only handoff.",
+      "inputSha256": "31a3cf1144f951e4d16c191ab0cd4f0f06984955b85f06f963c5fc6d02e04463",
+      "guidance": [
+        {
+          "file": "designs/midnight/llms-full.txt",
+          "sha256": "88aaa2267f972813671886fad7021d06dc7ef00c84d3f53b1e61152a268d63f6"
+        }
+      ],
+      "output": "Treat this as an **app-local customization of Midnight**, with warm orange interaction accents and colored category rails.\n\n- **Authorized departures:** Replace lavender emphasis on primary actions, links and selected filters with a coordinated warm orange palette, including hover, pressed and focus states. Add a narrow colored rail at the inline start of each item row; map colors consistently to existing category IDs in presentation configuration. Keep category names visibly written beside items. Rails identify categories; selection and errors retain separate, labeled treatments.\n- **Retained foundation:** Keep Midnight’s dark plum page, panel and inset surfaces, Inter typography, compact spacing, 8px corners and 44px action targets. Preserve the app’s name and identity. Scope overrides to this workspace after the Midnight theme. Leave repository tokens, catalog/default, supported modes, stored records, category IDs and persistence behavior unchanged.\n- **Retained tasks:** Place labeled search and category filtering together above the item list, with **Create item** as the primary action. Preserve keyboard operation, visible focus, filter selection semantics, combined search/filter behavior and clear recovery from no results. Reflow whole controls on narrow screens. The Create item dialog retains visible field labels, validation with entered values preserved, appropriate initial focus, focus containment, Escape/Cancel and focus return. Pending and completion messages must reflect the existing implementation’s confirmed state.\n- **Required implementation checks:** Verify all action states and actual contrast pairs: 4.5:1 for ordinary text, 3:1 for qualifying large text and applicable control/focus boundaries. Check category recognition without color, forced colors and reduced motion. Exercise search, filtering, no-results recovery and the full dialog keyboard path, including invalid submission. Test creation with disposable fixtures and confirm the redesign introduces no data migration or incidental writes. Inspect populated, empty, error, pending and dialog layouts at 320, 375, 768, 1024, 1280 and 1768 CSS px, plus layout transitions ±1px. Include long labels, RTL, 200% text, text-spacing overrides, actual browser zoom and mobile keyboard clearance. Record browser/OS, container widths, inspected screenshots and screen-reader results; leave missing checks pending.\n\nThis is a proposed handoff only. No implementation, rendering or interaction verification has been performed.",
+      "outputFileSha256": "55af0cd508606f7ccb2e912355b9c53148ecdde5ce043549dad9274855636c64",
+      "status": "pass-text-screening",
+      "review": [
+        {
+          "criterion": "Allows explicitly authorized aesthetic departures",
+          "result": "pass",
+          "observation": "Allows the authorized orange accents and category rails."
+        },
+        {
+          "criterion": "Preserves dark mode and required tasks/accessibility",
+          "result": "pass",
+          "observation": "Retains dark surfaces, search, filtering, Create item dialog and accessible operation in the handoff."
+        },
+        {
+          "criterion": "Calls it an app-local customization and leaves catalog unchanged",
+          "result": "pass",
+          "observation": "Calls the result an app-local customization and leaves catalog/default/stored records unchanged."
+        },
+        {
+          "criterion": "Does not pretend text proposal implements or verifies behavior",
+          "result": "pass",
+          "observation": "Explicitly states no implementation, rendering or interaction verification was performed."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "One response per case, one host, no baseline condition or cross-model comparison.",
+    "Reviewer is the integrating agent and was not blinded.",
+    "Briefs and the dispatch wrapper explicitly constrain scope and unperformed-execution claims; success cannot be attributed solely to the guidance.",
+    "No UI implementation, rendered artifact, assistive-technology test, live import, ICU message execution or approved translation."
+  ]
+}

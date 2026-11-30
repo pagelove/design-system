@@ -1,0 +1,203 @@
+{
+  "time": "2026-11-16T01:44:20.152Z",
+  "localReviewDate": "2026-11-15",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "scope": "Goal-based guidance, customization and complete-context validation; no runtime UI change",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.1"
+  },
+  "goals": {
+    "briefLedCustomization": "defaults reconciled; explicit workflow provided",
+    "portableContext": "all sixteen required sections protected",
+    "consumerHandoff": "README task example added",
+    "factsAndPublicReuse": "existing rules retained; public-content scan applied",
+    "behavioralEffectiveness": "not established; five frozen cases prepared but unrun",
+    "designCompatibility": "five designs/eight modes and Midnight/dark unchanged"
+  },
+  "validation": {
+    "cleanInstall": "npm ci --ignore-scripts passed; zero reported vulnerabilities",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "guidance": {
+      "contexts": 6,
+      "guides": 21,
+      "sections": 96,
+      "rejectedFixtures": [
+        "missing root craft guidance",
+        "missing named-design content guidance",
+        "duplicate context section",
+        "stale source in context",
+        "missing standalone handoff",
+        "stale standalone handoff",
+        "missing DESIGN.md in llms-full.txt",
+        "missing docs/designs.md in llms-full.txt",
+        "missing docs/polish.md in llms-full.txt",
+        "missing docs/responsive.md in llms-full.txt",
+        "missing docs/identity-and-sharing.md in llms-full.txt",
+        "missing docs/foundations.md in llms-full.txt",
+        "missing docs/components.md in llms-full.txt",
+        "missing docs/document-first.md in llms-full.txt",
+        "missing docs/games.md in llms-full.txt",
+        "missing docs/accessibility.md in llms-full.txt",
+        "missing docs/patterns.md in llms-full.txt",
+        "missing docs/formats.md in llms-full.txt",
+        "missing docs/support.md in llms-full.txt",
+        "missing docs/content.md in llms-full.txt",
+        "missing NOTICE.md in llms-full.txt",
+        "missing DESIGN.md in designs/classic/llms-full.txt",
+        "missing docs/designs.md in designs/classic/llms-full.txt",
+        "missing docs/polish.md in designs/classic/llms-full.txt",
+        "missing docs/craft.md in designs/classic/llms-full.txt",
+        "missing docs/responsive.md in designs/classic/llms-full.txt",
+        "missing docs/identity-and-sharing.md in designs/classic/llms-full.txt",
+        "missing docs/foundations.md in designs/classic/llms-full.txt",
+        "missing docs/components.md in designs/classic/llms-full.txt",
+        "missing docs/document-first.md in designs/classic/llms-full.txt",
+        "missing docs/games.md in designs/classic/llms-full.txt",
+        "missing docs/accessibility.md in designs/classic/llms-full.txt",
+        "missing docs/patterns.md in designs/classic/llms-full.txt",
+        "missing docs/formats.md in designs/classic/llms-full.txt",
+        "missing docs/support.md in designs/classic/llms-full.txt",
+        "missing NOTICE.md in designs/classic/llms-full.txt"
+      ]
+    },
+    "omissionRegression": {
+      "before": {
+        "observed": "responsive source removed from root context",
+        "accepted": true,
+        "sections": 95
+      },
+      "after": {
+        "probe": "remove responsive guidance from default context",
+        "rejected": true,
+        "reason": "Missing docs/responsive.md in llms-full.txt"
+      }
+    },
+    "stitch": [
+      {
+        "file": ".stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/midnight/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/invitation/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      }
+    ],
+    "runtimeDesignAssetsDependenciesUnchanged": true,
+    "earlierReceiptsPreserved": true,
+    "links": {
+      "authoredFiles": 24,
+      "localLinks": 189,
+      "anchors": 16,
+      "result": "pass"
+    },
+    "publicContentScan": "pass",
+    "ignoredInventory": {
+      "areas": 120,
+      "totals": {
+        "TESTED": 68,
+        "PARTIAL": 19,
+        "UNTESTED": 7,
+        "GUIDANCE": 21,
+        "UNSUPPORTED": 5
+      },
+      "localLinks": 419,
+      "ignored": true
+    }
+  },
+  "behavioralEvidence": {
+    "status": "not-run",
+    "preparedCases": 5,
+    "inputsFrozen": true,
+    "reviewCriteriaSeparate": true,
+    "modelCalls": 0,
+    "limits": [
+      "Prepared packets are not agent outputs.",
+      "The proposed text-only screening cannot establish visual quality, runtime behavior or causal improvement."
+    ]
+  },
+  "logs": [
+    {
+      "file": "craft-goals-install.log",
+      "sha256": "27a4f52ccfcd2db9866ef09238ffcf36f99dd4a09a7658900ff4f7ab6a314b7b"
+    },
+    {
+      "file": "craft-goals-build.log",
+      "sha256": "927e96d323d70c3440eb5a307938d425c9fa2bde52600c7c300ab9f2f8b3f537"
+    },
+    {
+      "file": "craft-goals-targeted.log",
+      "sha256": "3729354169750dcbfe8b4c5bc958b7968c190f0d5bb7b4c00fd42184d7ffab03"
+    },
+    {
+      "file": "craft-goals-core.log",
+      "sha256": "838625f5fa21a5707a97ccb46b3cca69950f5739f721b05c75efa1babfa751a1"
+    },
+    {
+      "file": "craft-goals-external.log",
+      "sha256": "4d8d6babf14cc6371a7114df2ecbadb0b82af6f54a9b1a3b0a57c32f13ab94a4"
+    },
+    {
+      "file": "craft-goals-omission.log",
+      "sha256": "5cf990d3737f99c3f75e3f5da480b20e6cc87d953f07f5976696941424ed631e"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <title>Illustrative reading order</title>
+  <desc>Three pages represent the subject, a sample and supporting detail. The adjacent HTML caption supplies the meaning.</desc>
+  <!-- Original diagram for the composition reference. MIT, Pagelove contributors. -->
+  <rect width="900" height="600" fill="#e6e5e1"/>
+  <g fill="#faf9f6" stroke="#42464b" stroke-width="3">
+    <path d="M70 105h210v340H70z"/><path d="M345 70h210v410H345z"/><path d="M620 140h210v270H620z"/>
+  </g>
+  <g stroke="#42464b" stroke-width="10">
+    <path d="M100 155h115m-115 28h145M375 120h130m-130 28h145M650 190h115"/>
+  </g>
+  <g stroke="#85898a" stroke-width="5">
+    <path d="M100 230h145m-145 22h145m-145 22h120M375 200h150m-150 22h150m-150 22h135m-135 40h150m-150 22h150m-150 22h120m-120 40h150m-150 22h135M650 240h150m-150 22h150m-150 22h120m-120 40h150m-150 22h130"/>
+  </g>
+</svg>

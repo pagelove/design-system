@@ -4,6 +4,10 @@ The same three working app compositions are available in every design at [the wo
 
 ## A distinct character, consistent craft
 
+Use the selected design as a coherent starting point, then compose for the actual product and task. See [copy and design craft](craft.md) for scoped refinements, subject-specific direction, evidence and asset choices. Do not infer that a screenshot, component style or popular visual treatment is appropriate without considering the content and audience.
+
+The visual prescriptions here describe the shipped app direction. Preserve them for ordinary refinements; follow [selection and customization](designs.md#refine-select-or-customize) when the brief explicitly requests a different direction. Required task behavior and accessibility do not become optional with a style change.
+
 | Design | Direction | Composition |
 | --- | --- | --- |
 | Classic | Precise and professional | Source Serif 4 headings, Inter controls, balanced density and quiet separators |
@@ -24,17 +28,41 @@ Use the light surface role for the page, regular for panels and strong for inset
 
 styles/product.css provides reusable app shell, navigation, metrics, project panels, activity lists, collections, forms, dialog and status compositions. At narrow sizes the sidebar becomes horizontal navigation, columns stack and all content remains in natural document flow. Avoid fixed content heights and truncated task labels. The product CSS requires app.css and is shared across all selected designs.
 
+## Page composition examples
+
+Choose an opening using [page purpose](craft.md#choose-the-opening-by-purpose). The [page composition reference](../examples/composition.html) offers three complete, selectable examples with the same design tokens:
+
+| Composition | Opening and continuation | Use when |
+| --- | --- | --- |
+| Product demonstration | A specific promise beside a real, local reading-size control; a broad sample page, practical details and a clear close. | The visitor needs to understand and try a concrete capability. The sample changes reading size locally; it is not a service signup. |
+| Editorial reading | Title and useful metadata lead straight into an article, with a section index, readable prose and a related next step. | Reading or finding information is the main task. No promotional hero is needed. |
+| Event invitation | Event name and practical details, a native disclosure for what to bring, a schedule and location/booking boundary. | Date, place and expectations determine the visitor's decision. All event details are explicitly illustrative. |
+
+The existing [workspace](../examples/workspace.html) supplies the task-first counterpart. These patterns can use any supported design/mode. They are examples, not a requirement to reuse a section count, image treatment or layout. Preserve a chosen design's identity while adapting composition to real content.
+
+Keep one visually clear next action for the current decision; related secondary actions can remain available when the workflow needs them. Use native radios, selects or checkboxes for choices, and appropriate tabs for switching panels, rather than styling every choice as a competing primary action. On wide layouts keep navigation easy to scan; deliberately reflow or collapse it when space, text size or localization demands it.
+
+Use a small, intentional set of type roles, including code and language-specific fallbacks where needed. Avoid adding a new font or size for each section, but do not enforce a universal family/size quota. Essential facts remain reading text rather than tiny captions. Cards, status badges, dividers and typography should express relationships or state; their shape alone is not a defect.
+
 ## Interaction quality
 
 Apply [Responsive Component Behavior and Visual Acceptance](responsive.md) to each composition. Preserving page width alone does not establish polish: protect short labels and figures, reflow groups, align adjacent actions and inspect real populated/menu/dialog/detail states. The opt-in [responsive reference](../examples/responsive.html) demonstrates these behaviors without changing a design's visual tokens.
 
-Actions need default, hover, pressed, focus, disabled and pending states. Use 160ms color/border feedback; no ambient motion. Reduced motion removes transitions and pressed movement. Navigation is URL-addressable, preserves design selection and supports browser history. Search has a useful empty state and clear-search recovery. The create-story dialog supports Escape, native focus containment and return focus. New text uses textContent, never HTML interpolation.
+Actions need default, hover, pressed, focus, disabled and pending states. The shipped app uses 160ms color/border feedback without ambient motion. Reduced motion removes transitions and pressed movement. Navigation is URL-addressable, preserves design selection and supports browser history. Search has a useful empty state and clear-search recovery. The create-story dialog supports Escape, native focus containment and return focus. New text uses textContent, never HTML interpolation.
 
 Settings demonstrate required-field and email validation, field-associated errors, first-error focus, saving, completion and reset. The settings demo does not simulate a server: edits and created stories last only until reload. A real application must add persistence, permission failures, conflict recovery and network failure/retry behavior appropriate to its service. Do not imply the preview provides those capabilities.
 
+### Motion implementation
+
+Use the selected design's `--design-transition-duration` for ordinary interaction feedback. The historical foundation durations are reference values, not a command to replace the app layer. Choose an easing appropriate to the state change; do not impose one duration or easing on every interaction.
+
+Name the properties that change, such as `transition: color var(--design-transition-duration) ease-out, background-color var(--design-transition-duration) ease-out`. Avoid `transition: all`, which can animate later layout or sizing changes unintentionally. Prefer transform/opacity for visual movement when appropriate and check the actual cost of other effects. Keep scrolling native for reading and task flows; any deliberate scroll treatment must preserve keyboard navigation, anchors and the ability to reach content.
+
+Build a complete resting state. Content must remain visible when JavaScript or animation fails; feedback must not depend on motion alone. Remove nonessential travel and animation for reduced motion while retaining readable progress and state changes. Do not add idle movement or scroll effects merely to satisfy a motion quota.
+
 ## Acceptance standard
 
-Inspect every supported design/mode at desktop and 320px widths, including all three screens, loaded fonts, long content, keyboard paths, focus, empty results, invalid submissions, pending/completed actions and reduced-motion behavior. Compare scrollWidth to clientWidth for overflow. Verify contrast for the actual composition. Export checks ensure portable values stay synchronized; they do not certify all accessibility or proprietary tool imports.
+Apply the six-width and component-transition matrix in [responsive acceptance](responsive.md#visual-acceptance-gate) to each affected design/mode. Include loaded fonts, long content, keyboard paths, focus, empty results, invalid submissions, pending/completed actions and reduced-motion behavior. Inspect the opening, middle, ending and meaningful scrolled-header states at recorded viewport heights; a full-page image alone cannot establish sticky behavior. Compare scrollWidth to clientWidth for overflow and verify contrast for the actual composition. Export checks ensure portable values stay synchronized; they do not certify all accessibility or proprietary tool imports.
 
 ## Review refinements
 

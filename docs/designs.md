@@ -6,6 +6,19 @@ Read `designs/catalog.json`, then select the requested ID. With no explicit requ
 
 Shared guidance describes accessible behavior, document-first development and component contracts. Each design describes visual choices. Selecting Forest should not inherit Classic's white page or serif headings because a root guide was loaded first. Use the selected guide and exports together.
 
+## Refine, select or customize
+
+| Request | Apply it this way |
+| --- | --- |
+| Fix copy, a control or a layout in the current app | Keep the selected design's identity and values; repair the affected task and states. |
+| Use another existing design or mode | Select its complete bundle and a declared mode. Do not combine palettes accidentally or invent a missing mode. |
+| Explicitly change the visual direction | Identify the authorized dimensions and record the app's deliberate overrides. Call the result a customization of its starting design, rather than an unchanged collection design. |
+| Add a reusable collection design | Follow [Add a design](#add-a-design), author canonical values and regenerate every format. Keep the collection default unless changing it was requested. |
+
+Neutral panel borders, restrained decoration and the sample compositions are collection aesthetic defaults. They guide ordinary use and refinement; an explicit brief can replace those choices. Accessibility, accurate content, required tasks and honest verification remain constraints. A new palette does not authorize an unsupported mode or a silent catalog change. App-local overrides do not update this repository unless that change is requested.
+
+For a substantial redesign, choose a direction from the product's actual content and tasks using [craft](craft.md). For a wording correction, do not impose a new palette, concept exercise or full-app audit.
+
 ## Sources and generation
 
 `designs/catalog.json` registers IDs and the global default. Each `designs/<id>/design.json` contains its name, description, local default mode, available modes, foundation overrides, appearance and guidance. JSON Schemas are in `schemas/catalog.schema.json` and `schemas/design.schema.json`.
@@ -32,7 +45,7 @@ The preview uses URL parameters (`?design=forest&mode=dark`), not a hidden saved
 
 1. Create `designs/<id>/design.json`, using an existing definition as a structural starting point. Use a stable lowercase ID and include all appearance settings.
 2. Declare supported modes and one local default. Cover page/surface colors, text, actions, focus, disabled/error/selection states and links. Do not use automatic inversion.
-3. Write concrete guidance for fonts, colors, shapes and density. Keep font fallbacks and license requirements explicit. Preserve neutral panel borders and no decorative northeast arrows.
+3. Write concrete guidance for fonts, colors, shapes and density. Keep font fallbacks and license requirements explicit. Start with the collection's neutral panel and restrained-decoration defaults; document aesthetic departures required by the new brief and verify their actual compositions.
 4. Register the ID in the catalog. Change the global default only if intended.
 5. Build and check. Compare real components in every mode, inspect mobile/keyboard/error/loading states and add a screenshot. Check contrast in actual contexts.
 

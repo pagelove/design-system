@@ -23,8 +23,6 @@
 .ds-metric dd { margin:0; color:var(--text-strong); font-size:clamp(1rem,6cqi,1.75rem); font-variant-numeric:tabular-nums; }
 .ds-atomic { white-space:nowrap; overflow-wrap:normal; word-break:normal; }
 .ds-dialog-actions { margin-block-start:1.5rem; }
-/* Preserve the button palette when opting into the older dialog pattern styles. */
-.ds-dialog.ds-responsive-surface .pl-button.ds-action { color:var(--_fg); background:transparent; }
 @container (max-width:28rem) {
   .ds-toolbar { display:grid; grid-template-columns:minmax(0,1fr); }
   .ds-toolbar > .ds-actions,.ds-toolbar > .ds-action-pair { inline-size:100%; }

@@ -8,6 +8,7 @@ import os from 'node:os';
 import {loadDesigns} from './designs.mjs';
 import {checkPortability} from './check-portability.mjs';
 import {checkBranding} from './check-branding.mjs';
+import {checkGuidance,checkGuidanceRegressions} from './check-guidance.mjs';
 import {button,field,choice,progress} from '../components/index.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).filter(e=>!['.git','node_modules','.taste-skill','test-results','playwright-report'].includes(e.name)).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}
@@ -17,6 +18,7 @@ const rebuild=spawnSync(process.execPath,['scripts/build.mjs'],{cwd:root,encodin
 for(const p of initial)assert.equal(hash(p),before[p],'Generated drift: run npm run build: '+path.relative(root,p));
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const {catalog,designs}=loadDesigns();
+const guidance={...checkGuidance(root,catalog,designs),rejectedFixtures:checkGuidanceRegressions(root,catalog,designs)};
 const all=read('exports/tokens.json');assert.ok(Object.keys(all.foundations).length>=233);
 assert.equal(all.design,catalog.defaultDesign);assert.equal(all.defaultMode,catalog.defaultMode);
 assert.deepEqual(Object.keys(all.semantic).sort(),Object.keys(designs.find(d=>d.id===catalog.defaultDesign).modes).sort());
@@ -91,4 +93,4 @@ for(const d of designs)for(const [mode,v]of Object.entries(read('designs/'+d.id+
 for(const d of designs)for(const [mode,v]of Object.entries(read('designs/'+d.id+'/exports/tokens.json').resolved))for(const role of ['border-strong','border-focused','border-danger-strong'])for(const surface of ['background-surface-light','background-surface-regular']){const ratio=contrast(v[role],v[surface]);assert.ok(ratio>=3, d.id+' '+mode+' '+role+' on '+surface+' contrast '+ratio);controlContrasts.push({design:d.id,mode,role,surface,ratio:Number(ratio.toFixed(2))});}
 const portability=await checkPortability(root,catalog,designs);
 console.log(JSON.stringify({branding:checkBranding(root)}));
-console.log(JSON.stringify({result:'pass',portability,textFiles:checked,designs:designs.length,defaultDesign:catalog.defaultDesign,defaultMode:catalog.defaultMode,semanticRolesPerMode:110,libraryEntries:inventory.entries.length,checks:['deterministic generation','per-design exports and mode availability','alternate default regeneration and stale-mode removal','invalid catalog rejection','JSON parsing','token reference resolution','DTCG subset validation','Stitch copy parity','escaping and state contracts','internal-content scan','repository allowlist','local links','selected contrast pairs across designs','control and focus contrast','guide title and tracking parity'],contrasts,controlContrasts,interactionContrasts,limits:['DTCG subset checks are not an independent full-spec certification.','Figma/Stitch/native/framework imports are not executed here.','Browser task evidence is recorded separately.']},null,2));
+console.log(JSON.stringify({result:'pass',guidance,portability,textFiles:checked,designs:designs.length,defaultDesign:catalog.defaultDesign,defaultMode:catalog.defaultMode,semanticRolesPerMode:110,libraryEntries:inventory.entries.length,checks:['deterministic generation','per-design exports and mode availability','alternate default regeneration and stale-mode removal','invalid catalog rejection','JSON parsing','token reference resolution','DTCG subset validation','Stitch copy parity','escaping and state contracts','internal-content scan','repository allowlist','local links','selected contrast pairs across designs','control and focus contrast','guide title and tracking parity'],contrasts,controlContrasts,interactionContrasts,limits:['DTCG subset checks are not an independent full-spec certification.','Figma/Stitch/native/framework imports are not executed here.','Browser task evidence is recorded separately.']},null,2));

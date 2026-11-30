@@ -9,6 +9,7 @@ import {fileURLToPath} from 'node:url';
 import {sourceRoot,loadDesigns,readJSON} from './designs.mjs';
 import {toDtcg} from './dtcg.mjs';
 import {buildBranding} from './branding.mjs';
+import {buildSkillPackage} from './skill-package.mjs';
 const releaseVersion=readJSON('package.json').version;
 const requested=readJSON('designs/catalog.json');
 if(process.env.DESIGN_DEFAULT)requested.defaultDesign=process.env.DESIGN_DEFAULT;
@@ -78,7 +79,7 @@ function modeGuide(mode){
  return content.replace('\n---\n\n#','\n'+yaml({components})+'---\n\n#');
 }
 enrich({design,base,resolved,defaultMode,dtcg,json,put,guide:modeGuide,version:releaseVersion});
-const contextFiles=['DESIGN.md','docs/designs.md','docs/polish.md','docs/responsive.md','docs/identity-and-sharing.md','docs/foundations.md','docs/components.md','docs/document-first.md','docs/games.md','docs/accessibility.md','docs/patterns.md','docs/formats.md','docs/support.md','docs/content.md','NOTICE.md'];
+const contextFiles=['DESIGN.md','docs/designs.md','docs/polish.md','docs/craft.md','docs/responsive.md','docs/identity-and-sharing.md','docs/foundations.md','docs/components.md','docs/document-first.md','docs/games.md','docs/accessibility.md','docs/patterns.md','docs/formats.md','docs/support.md','docs/content.md','NOTICE.md'];
 put('llms-full.txt',contextFiles.map(p=>`\n===== ${p} =====\n\n${fs.readFileSync(path.join(p==='DESIGN.md'?root:sourceRoot,p),'utf8')}`).join('\n'));
 for(const mode of ['light','dark'])if(!semantic[mode]){const file=path.join(root,'tokens',mode+'.tokens.json');if(fs.existsSync(file))fs.unlinkSync(file);const staleGuide=path.join(root,'.stitch',mode+'.DESIGN.md');if(fs.existsSync(staleGuide))fs.unlinkSync(staleGuide);}
 return {base,semantic,resolved,block};
@@ -94,6 +95,7 @@ putRoot('styles/forced-colors.css',renderForcedColors(readJSON('tokens/semantic.
 const standaloneTemplate=fs.readFileSync(path.join(sourceRoot,'templates/standalone.html.tmpl'),'utf8');
 for(const d of designs){const escapeHTML=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');putRoot('designs/'+d.id+'/preview.html',standaloneTemplate.replaceAll('{{NAME}}',escapeHTML(d.name)).replaceAll('{{ID}}',d.id).replaceAll('{{MODE}}',d.defaultMode).replace('{{OPTIONS}}',Object.keys(d.modes).map(mode=>'<option value="'+mode+'"'+(mode===d.defaultMode?' selected':'')+'>'+mode+'</option>').join('')));}
 putRoot('designs/index.json',JSON.stringify(index,null,2)+'\n');
+buildSkillPackage({sourceRoot,outputRoot,index});
 putRoot('examples/design-catalog.js','// Generated from designs/catalog.json and design definitions.\nwindow.designCatalog = '+JSON.stringify(index,null,2)+';\n');
 let css='/* Generated selectable design bundles. Default is set by designs/catalog.json. */\n';
 for(const d of designs){const b=built.get(d.id);const selector='[data-design="'+d.id+'"]';css+=b.block(selector,{...b.base,...b.semantic[d.defaultMode],'design-color-scheme':d.defaultMode});for(const mode of Object.keys(d.modes))css+=b.block(selector+'[data-theme="'+mode+'"]',{...b.semantic[mode],'design-color-scheme':mode});}

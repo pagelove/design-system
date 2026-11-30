@@ -1,12 +1,9 @@
 import {test, expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 
 async function scan(page,info,state,expectedTargets) {
   // Use axe's default rule set, with no tag filter or disabled rules.
-  const result=await new AxeBuilder({page}).analyze();
-  await info.attach(`axe-${state}`,{body:Buffer.from(JSON.stringify(result,null,2)),contentType:'application/json'});
-  expect(result.violations).toEqual([]);
-  expect(result.incomplete).toEqual([]);
+  const result=await scanAccessibility(page,{info,name:`axe-${state}`,scope:'default'});
   // A scan that silently stops exercising the isolated trigger is not a regression pass.
   const targets=result.passes.find(rule=>rule.id==='aria-allowed-attr')?.nodes.map(node=>node.target)??[];
   for(const target of expectedTargets)expect(targets).toContainEqual([target]);

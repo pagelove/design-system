@@ -1,0 +1,3 @@
+/* Intentionally invalid import chain, used only by the guard's rejection test. */
+@import '../../styles/app.css';
+@import './consumer-conflict.css';

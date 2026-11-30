@@ -1,0 +1,420 @@
+{
+  "time": "2026-11-30T19:18:50.540Z",
+  "localReviewDate": "2026-11-30",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "scope": "Five reported consumer override and button state protections",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.1",
+    "playwright": "1.64.1",
+    "browsers": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ]
+  },
+  "preserved": {
+    "defaultDesign": "midnight",
+    "defaultMode": "dark",
+    "designs": 5,
+    "modes": 8,
+    "canonicalTokens": "unchanged",
+    "linuxVisualBaselines": "unchanged"
+  },
+  "dependencies": {
+    "postcss": "8.5.32; promoted existing transitive version to direct devDependency",
+    "postcssValueParser": "4.2.0; pinned new devDependency",
+    "audit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "validation": {
+    "pinnedInstall": "pass",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "guidance": {
+      "contexts": 6,
+      "guides": 21,
+      "sections": 96,
+      "standaloneContracts": 84,
+      "skillContexts": 5,
+      "rejectedFixtures": [
+        "missing root craft guidance",
+        "missing named-design content guidance",
+        "duplicate context section",
+        "stale source in context",
+        "missing standalone handoff",
+        "stale standalone handoff",
+        "missing Page composition, imagery and motion",
+        "stale Page composition, imagery and motion",
+        "missing Responsive Component Behavior and Visual Acceptance",
+        "stale Responsive Component Behavior and Visual Acceptance",
+        "missing Consumer overrides and state acceptance",
+        "stale Consumer overrides and state acceptance",
+        "stale skill catalog",
+        "stale skill context",
+        "missing skill route",
+        "missing skill attribution",
+        "missing DESIGN.md in llms-full.txt",
+        "missing docs/designs.md in llms-full.txt",
+        "missing docs/polish.md in llms-full.txt",
+        "missing docs/responsive.md in llms-full.txt",
+        "missing docs/identity-and-sharing.md in llms-full.txt",
+        "missing docs/foundations.md in llms-full.txt",
+        "missing docs/components.md in llms-full.txt",
+        "missing docs/document-first.md in llms-full.txt",
+        "missing docs/games.md in llms-full.txt",
+        "missing docs/accessibility.md in llms-full.txt",
+        "missing docs/patterns.md in llms-full.txt",
+        "missing docs/formats.md in llms-full.txt",
+        "missing docs/support.md in llms-full.txt",
+        "missing docs/content.md in llms-full.txt",
+        "missing NOTICE.md in llms-full.txt",
+        "missing DESIGN.md in designs/classic/llms-full.txt",
+        "missing docs/designs.md in designs/classic/llms-full.txt",
+        "missing docs/polish.md in designs/classic/llms-full.txt",
+        "missing docs/craft.md in designs/classic/llms-full.txt",
+        "missing docs/responsive.md in designs/classic/llms-full.txt",
+        "missing docs/identity-and-sharing.md in designs/classic/llms-full.txt",
+        "missing docs/foundations.md in designs/classic/llms-full.txt",
+        "missing docs/components.md in designs/classic/llms-full.txt",
+        "missing docs/document-first.md in designs/classic/llms-full.txt",
+        "missing docs/games.md in designs/classic/llms-full.txt",
+        "missing docs/accessibility.md in designs/classic/llms-full.txt",
+        "missing docs/patterns.md in designs/classic/llms-full.txt",
+        "missing docs/formats.md in designs/classic/llms-full.txt",
+        "missing docs/support.md in designs/classic/llms-full.txt",
+        "missing NOTICE.md in designs/classic/llms-full.txt"
+      ]
+    },
+    "overrideGuardCases": 26,
+    "overrideCLI": "conflict rejected with exit 1; supported customization accepted with exit 0",
+    "consumerFiles": [
+      "examples/branding.html",
+      "examples/button-states.css",
+      "examples/button-states.html",
+      "examples/catalog.html",
+      "examples/composition-editorial.html",
+      "examples/composition-invitation.html",
+      "examples/composition.css",
+      "examples/composition.html",
+      "examples/designs.html",
+      "examples/frameworks/Button.svelte",
+      "examples/frameworks/Button.vue",
+      "examples/patterns.css",
+      "examples/patterns.html",
+      "examples/quality.html",
+      "examples/responsive.css",
+      "examples/responsive.html",
+      "examples/workspace.html",
+      "styles/gallery.css",
+      "styles/product.css",
+      "styles/patterns.css",
+      "styles/responsive.css",
+      "tests/fixtures/consumer-overrides.css"
+    ],
+    "consumerFindings": [],
+    "browser": {
+      "startTime": "2026-11-30T18:57:10.855Z",
+      "duration": 899052.574,
+      "expected": 308,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "perEngine": {
+        "chromium": 103,
+        "firefox": 103,
+        "webkit": 103
+      }
+    },
+    "targetedBrowser": {
+      "startTime": "2026-11-30T18:39:27.179Z",
+      "duration": 214149.25400000002,
+      "expected": 54,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "relationship": "Overlapping subset before final clean install; not additional distinct coverage."
+    }
+  },
+  "fontReadinessFollowup": {
+    "initialFailure": "WebKit editorial/dark quality preview reported two font weights failed; all font network responses were 200. Five unchanged reruns passed.",
+    "unchangedReruns": {
+      "startTime": "2026-11-30T19:14:17.858Z",
+      "duration": 25646.246000000003,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "correction": "Wait for all nine sequential font diagnostics before starting the accessibility scan. Existing font success assertions retained before and after the scan.",
+    "finalAffectedGroup": {
+      "startTime": "2026-11-30T19:16:14.352Z",
+      "duration": 72551.74,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "causeLimit": "Timing weakness identified; original transient failure did not reproduce, so causality is not conclusively established. Initial full-run failure remains recorded."
+  },
+  "normalPaint": {
+    "nativeCases": 24,
+    "nativeStateMeasurements": 768,
+    "previewCases": 3,
+    "previewStateMeasurements": 672,
+    "minimumNativeTextRatio": 4.84904316078692,
+    "minimumPreviewTextRatio": 4.84904316078692,
+    "minimumNativeFocusRatio": 4.411009136103545,
+    "method": "Composed computed solid label paint; 17 samples of supported computed two-stop text gradients; unsupported paint unresolved."
+  },
+  "negativeRegression": [
+    {
+      "engine": "chromium",
+      "normal": 18.883060964594996,
+      "hover": 1.039867379574624,
+      "pressed": 1.1543801571798287,
+      "expected": "Rest passes, hover and pressed fail; unsupported filter must be unresolved."
+    },
+    {
+      "engine": "firefox",
+      "normal": 18.883060964594996,
+      "hover": 1.039867379574624,
+      "pressed": 1.1543801571798287,
+      "expected": "Rest passes, hover and pressed fail; unsupported filter must be unresolved."
+    },
+    {
+      "engine": "webkit",
+      "normal": 18.883060964594996,
+      "hover": 1.039867379574624,
+      "pressed": 1.1543801571798287,
+      "expected": "Rest passes, hover and pressed fail; unsupported filter must be unresolved."
+    }
+  ],
+  "incompleteResolution": {
+    "scans": 24,
+    "resolvedNodes": 672,
+    "inactiveNodes": 0,
+    "unresolvedNodes": 0,
+    "scope": "Existing component matrix only; other historical manual-review flags retain their scope."
+  },
+  "visual": {
+    "reviewer": "implementing agent",
+    "engine": "chromium",
+    "inspectedCount": 20,
+    "matrixPanels": 16,
+    "consumerDialogs": 4,
+    "automatedMatrixWidths": [
+      320,
+      375,
+      479,
+      480,
+      481,
+      768,
+      879,
+      880,
+      881,
+      1024,
+      1280,
+      1768
+    ],
+    "observations": "All eight modes inspected at both widths. Labels remain intact, focus rings visible, state headings associated with their controls and groups separated. No unresolved clipping or state-paint defect found in this set. Desktop uses four columns; narrow panels deliberately stack states. Existing token-based glows retained.",
+    "inspected": [
+      {
+        "id": "midnight-dark-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "43dbccb89d3e15286c86a613d5c695a48f49dd0e84405a4e5ca4def006b5cfdb"
+      },
+      {
+        "id": "classic-light-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "e8a07d92c2aefeecb22b0d711189134978cb4c4a7cee207cbba7c4441e19303d"
+      },
+      {
+        "id": "classic-dark-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "c598e19455afdcdba5d4e423f6ddd84b5a5d9c6037fd98013fae86615175bde9"
+      },
+      {
+        "id": "editorial-light-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "c39b4fa2c09062f8e1a66561236b783729e6674722436916eb50f8b6421ae2cd"
+      },
+      {
+        "id": "editorial-dark-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "d0e7b8b827f8835bd9e148a0f2a9652754e49de17b2b32432deb015ef7ced9d8"
+      },
+      {
+        "id": "forest-light-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "19f6b33d667dc97e1771b9b26f8a8bb631e57e961313d06a9746e6b1c37b31e1"
+      },
+      {
+        "id": "forest-dark-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "7d57b43a3c469f27a783e8f4b979c5af02909de11f965245eaa3510c888aeb9f"
+      },
+      {
+        "id": "invitation-dark-1280.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "sha256": "c51fdced2c345a9f091434884543913c6ed8e27e4009c4f3dac2aef186ec24c7"
+      },
+      {
+        "id": "midnight-dark-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "57282788492cbfd03b0a532da6ed85e9ffd65280303ec1727e1401cc1cea7c4c"
+      },
+      {
+        "id": "classic-light-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "9e58f9f00f99f5186eb1d078d45df4aab32df9aa649c4440c5d006305b3c0fb6"
+      },
+      {
+        "id": "classic-dark-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "8ce8ee6bfffe7a7e222b0d2930ea1c775217137b5697c9be57c9512a3d96b9ca"
+      },
+      {
+        "id": "editorial-light-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "cdf94e343f4405c7a5402705e46a20a1c3f86c0d9ee6a1447ede86af7333ebc6"
+      },
+      {
+        "id": "editorial-dark-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "17f85b90d61db7a086fd8f70162e0055044b70306bee5725dee8a4be6aad3239"
+      },
+      {
+        "id": "forest-light-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "f9fb38adb507cb4055b901230c537dce4d834871602b8c5368fb18608727e7ec"
+      },
+      {
+        "id": "forest-dark-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "e52c6815ecba5cb154b7edd9fc8664822fb9c335488a7f6739a54fa09ab446f2"
+      },
+      {
+        "id": "invitation-dark-375.png",
+        "kind": "state-theme element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "cbd3bbf971eaf6665797df15c438b2f73d805d92359a067db6f29f51ce4240e7"
+      },
+      {
+        "id": "midnight-dark-375-dialog.png",
+        "kind": "invoice validation dialog element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "6aa25ffcfd8f116266bcdda6ca3ac980121d68b65644cf9adc37a1c93e436f7f"
+      },
+      {
+        "id": "midnight-dark-1024-dialog.png",
+        "kind": "invoice validation dialog element",
+        "viewport": {
+          "width": 1024,
+          "height": 1000
+        },
+        "sha256": "0893f0b6b7804e8c96503de8db6b0c9d8761cb7848ceb41be473ca1a68ecd344"
+      },
+      {
+        "id": "classic-light-375-dialog.png",
+        "kind": "invoice validation dialog element",
+        "viewport": {
+          "width": 375,
+          "height": 1000
+        },
+        "sha256": "914c0b3a29e437b8b7bc3437a540983ecc9563b722e06da785705f9517e1eac9"
+      },
+      {
+        "id": "classic-light-1024-dialog.png",
+        "kind": "invoice validation dialog element",
+        "viewport": {
+          "width": 1024,
+          "height": 1000
+        },
+        "sha256": "7e1c16ed9ce7069cc245f28f55c29b727e47d410a5ac4c885802d18b79655e96"
+      }
+    ]
+  },
+  "limits": [
+    "CSS guard does not infer arbitrary DOM selector matches, inspect inline attributes/JS style objects or preprocess framework CSS. Core styles are trusted.",
+    "Known paint stack and finite gradient samples only; no arbitrary-image pixel certification.",
+    "State comparison covers active buttons; existing component coverage is complementary.",
+    "Original external application not supplied; fixture reproduces the reported mechanism.",
+    "Windows execution; no new Linux visual-baseline/hosted run, real zoom, device/AT or live design-tool import.",
+    "One implementing-agent screenshot review; no independent user or model evaluation."
+  ]
+}

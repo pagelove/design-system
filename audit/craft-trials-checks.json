@@ -1,0 +1,55 @@
+{
+  "time": "2026-11-16T01:48:40.225Z",
+  "scope": "Five isolated text-only instruction-adherence screens, not an app implementation benchmark",
+  "results": "reference/craft-trial-results.json",
+  "resultsSha256": "ea309d7191e77d5803b806b12d1a4fe349fc41c6f3a8a56a6ee95037c8c544aa",
+  "cases": 5,
+  "reviewedCriteria": 20,
+  "result": "five text screens meet their reviewed criteria",
+  "testedGuidanceMatchesCurrentFiles": true,
+  "frozenInputHashesVerified": true,
+  "reviewCriteriaPreRunHash": "a9e552a6b868130f5c260fd180a1ace5bb98738af3b36ee94f34bf63e5fe8b94",
+  "pluralSpotCheck": {
+    "node": "v24.22.1",
+    "icu": "78.3",
+    "locale": "pl",
+    "checkedCounts": 13,
+    "result": "pass",
+    "limits": "Checks category selection only, not ICU message compilation, translation or layout."
+  },
+  "limits": [
+    "One response per case, one host, no baseline condition or cross-model comparison.",
+    "Reviewer is the integrating agent and was not blinded.",
+    "Briefs and the dispatch wrapper explicitly constrain scope and unperformed-execution claims; success cannot be attributed solely to the guidance.",
+    "No UI implementation, rendered artifact, assistive-technology test, live import, ICU message execution or approved translation."
+  ],
+  "publication": "local uncommitted changes",
+  "finalVerification": {
+    "time": "2026-11-16T01:51:04.703Z",
+    "core": "pass",
+    "coreLog": {
+      "file": "craft-trials-core.log",
+      "sha256": "1b256d172c3b0295066dfc402c47984d723fd515538b985672279149b61735a1"
+    },
+    "testedGuidanceUnchanged": true,
+    "links": {
+      "authoredFiles": 24,
+      "localLinks": 195,
+      "anchors": 16,
+      "result": "pass"
+    },
+    "publicContentScan": "pass",
+    "inventory": {
+      "ignored": true,
+      "areas": 120,
+      "totals": {
+        "TESTED": 68,
+        "PARTIAL": 20,
+        "UNTESTED": 6,
+        "GUIDANCE": 21,
+        "UNSUPPORTED": 5
+      },
+      "localLinks": 425
+    }
+  }
+}

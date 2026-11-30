@@ -1,0 +1,2 @@
+/* Intentionally invalid consumer CSS. The regression test must reject it. */
+.pl-button--light.pl-button--lg { color:#111111 !important; background:#ffffff !important; }

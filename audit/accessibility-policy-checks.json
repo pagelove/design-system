@@ -1,0 +1,662 @@
+{
+  "time": "2026-11-30T21:02:39.566Z",
+  "localReviewDate": "2026-11-30",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "scope": "WCAG 2.1 A selection and consistent incomplete-result acceptance throughout the browser suite",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.1",
+    "playwright": "1.64.1",
+    "axe": "4.14.0",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ]
+  },
+  "preserved": {
+    "defaultDesign": "midnight",
+    "defaultMode": "dark",
+    "designs": 5,
+    "modes": 8,
+    "canonicalTokens": "unchanged",
+    "linuxVisualBaselines": "unchanged",
+    "dependencies": "unchanged from the preceding override-protection batch"
+  },
+  "validation": {
+    "cleanInstall": "pass",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "policyUnitCases": 12,
+    "policy": {
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22a",
+        "wcag22aa"
+      ],
+      "applicableRules": 70,
+      "selectedRules": 70,
+      "missing": [],
+      "checkedTestSources": 17,
+      "scanHelper": "tests/helpers/accessibility.mjs"
+    },
+    "guidance": {
+      "contexts": 6,
+      "guides": 21,
+      "sections": 96,
+      "standaloneContracts": 84,
+      "skillContexts": 5,
+      "rejectedFixtures": [
+        "missing root craft guidance",
+        "missing named-design content guidance",
+        "duplicate context section",
+        "stale source in context",
+        "missing standalone handoff",
+        "stale standalone handoff",
+        "missing Page composition, imagery and motion",
+        "stale Page composition, imagery and motion",
+        "missing Responsive Component Behavior and Visual Acceptance",
+        "stale Responsive Component Behavior and Visual Acceptance",
+        "missing Consumer overrides and state acceptance",
+        "stale Consumer overrides and state acceptance",
+        "stale skill catalog",
+        "stale skill context",
+        "missing skill route",
+        "missing skill attribution",
+        "missing DESIGN.md in llms-full.txt",
+        "missing docs/designs.md in llms-full.txt",
+        "missing docs/polish.md in llms-full.txt",
+        "missing docs/responsive.md in llms-full.txt",
+        "missing docs/identity-and-sharing.md in llms-full.txt",
+        "missing docs/foundations.md in llms-full.txt",
+        "missing docs/components.md in llms-full.txt",
+        "missing docs/document-first.md in llms-full.txt",
+        "missing docs/games.md in llms-full.txt",
+        "missing docs/accessibility.md in llms-full.txt",
+        "missing docs/patterns.md in llms-full.txt",
+        "missing docs/formats.md in llms-full.txt",
+        "missing docs/support.md in llms-full.txt",
+        "missing docs/content.md in llms-full.txt",
+        "missing NOTICE.md in llms-full.txt",
+        "missing DESIGN.md in designs/classic/llms-full.txt",
+        "missing docs/designs.md in designs/classic/llms-full.txt",
+        "missing docs/polish.md in designs/classic/llms-full.txt",
+        "missing docs/craft.md in designs/classic/llms-full.txt",
+        "missing docs/responsive.md in designs/classic/llms-full.txt",
+        "missing docs/identity-and-sharing.md in designs/classic/llms-full.txt",
+        "missing docs/foundations.md in designs/classic/llms-full.txt",
+        "missing docs/components.md in designs/classic/llms-full.txt",
+        "missing docs/document-first.md in designs/classic/llms-full.txt",
+        "missing docs/games.md in designs/classic/llms-full.txt",
+        "missing docs/accessibility.md in designs/classic/llms-full.txt",
+        "missing docs/patterns.md in designs/classic/llms-full.txt",
+        "missing docs/formats.md in designs/classic/llms-full.txt",
+        "missing docs/support.md in designs/classic/llms-full.txt",
+        "missing NOTICE.md in designs/classic/llms-full.txt"
+      ]
+    },
+    "browser": {
+      "startTime": "2026-11-30T20:50:58.614Z",
+      "duration": 644965.4319999999,
+      "expected": 321,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "perEngine": {
+      "chromium": 107,
+      "firefox": 107,
+      "webkit": 107
+    },
+    "policyBrowserCases": 12
+  },
+  "scanEvidence": {
+    "pairedRawAndReviewAttachments": 402,
+    "positiveScans": 381,
+    "positiveViolations": 0,
+    "positiveUnresolved": 0,
+    "resolvedIncompleteNodes": 1227,
+    "resolutionMethods": {
+      "solid text-run paint with character occlusion checks": 75,
+      "computed solid paint": 954,
+      "17 samples of the computed two-stop text gradient": 198
+    },
+    "scopeCounts": {
+      "WCAG A/AA tags": 375,
+      "axe default rules": 6
+    },
+    "expectedNegativeRejections": 21,
+    "negativeCases": [
+      {
+        "engine": "chromium",
+        "test": "WCAG 2.1 A Label in Name rejects a mismatched label and accepts its correction",
+        "name": "expected-label-rejection-review",
+        "violationRules": [
+          "label-content-name-mismatch"
+        ],
+        "unresolved": []
+      },
+      {
+        "engine": "chromium",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-unknown-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "unknown-check",
+            "status": "unresolved",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-targetless-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Incomplete rule has no inspectable targets"
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-paint-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Unsupported text paint, visibility or effect"
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-nested-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-occlusion-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Text is obscured or clipped"
+          }
+        ]
+      },
+      {
+        "engine": "chromium",
+        "test": "actual incomplete button paint is measured and a bad consumer override fails the same gate",
+        "name": "expected-consumer-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "WCAG 2.1 A Label in Name rejects a mismatched label and accepts its correction",
+        "name": "expected-label-rejection-review",
+        "violationRules": [
+          "label-content-name-mismatch"
+        ],
+        "unresolved": []
+      },
+      {
+        "engine": "firefox",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-unknown-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "unknown-check",
+            "status": "unresolved",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-targetless-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Incomplete rule has no inspectable targets"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-paint-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Unsupported text paint, visibility or effect"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-nested-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-occlusion-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Text is obscured or clipped"
+          }
+        ]
+      },
+      {
+        "engine": "firefox",
+        "test": "actual incomplete button paint is measured and a bad consumer override fails the same gate",
+        "name": "expected-consumer-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "WCAG 2.1 A Label in Name rejects a mismatched label and accepts its correction",
+        "name": "expected-label-rejection-review",
+        "violationRules": [
+          "label-content-name-mismatch"
+        ],
+        "unresolved": []
+      },
+      {
+        "engine": "webkit",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-unknown-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "unknown-check",
+            "status": "unresolved",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-targetless-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Incomplete rule has no inspectable targets"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "unknown, targetless and unsupported incomplete findings fail even without violations",
+        "name": "expected-paint-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Unsupported text paint, visibility or effect"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-nested-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "solid text resolves only measured contrast and unobscured text",
+        "name": "expected-occlusion-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "unresolved",
+            "reason": "Text is obscured or clipped"
+          }
+        ]
+      },
+      {
+        "engine": "webkit",
+        "test": "actual incomplete button paint is measured and a bad consumer override fails the same gate",
+        "name": "expected-consumer-contrast-rejection-review",
+        "violationRules": [],
+        "unresolved": [
+          {
+            "rule": "color-contrast",
+            "status": "fail",
+            "reason": "Unsupported rule"
+          }
+        ]
+      }
+    ],
+    "rulePresence": "Every actual tagged scan includes Label in Name in its result inventory; corrected-label fixtures explicitly assert matching pass nodes."
+  },
+  "visual": {
+    "reviewer": "implementing agent",
+    "count": 30,
+    "observations": [
+      "All eight modes inspected at both widths. The square add control uses a clearly visible, centred plus icon matching the adjacent icon style. Action labels remain intact and surrounding controls reflow. Disabled examples remain intentionally subdued. No new clipping or icon legibility defect identified.",
+      "Eight actual images inspected: Chromium and Firefox, Editorial/light and Midnight/dark, 320 and 1280 CSS px. The complete caption now fits inside the illustration with natural vertical wrapping. The main title and caption remain separate and intact. No clipping found in this inspected set.",
+      "Opened all six element captures. Classic/light and Midnight/dark at 320 × 900 with 200% root text, WCAG text-spacing overrides and RTL show an intact two-line title and horizontal caption below it, with clear separation and no clipped text in Chromium, Firefox or WebKit."
+    ],
+    "images": [
+      {
+        "file": "midnight-dark-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "6ee934614221d0616f7bfe0270c8f296c955f6df18097cde090c48e4b8d2bd48"
+      },
+      {
+        "file": "midnight-dark-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "74dc30febcf721df9e00eb46488e6cfe6fcdf44b3ad101971f8058e8d29e159a"
+      },
+      {
+        "file": "classic-light-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "ad0d8680dd07137d1ec6016d4b2d3cbcb26f87dc7a4ccc5eb9cf6cfe20a5cbdf"
+      },
+      {
+        "file": "classic-light-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "757ac3b620988116be789b5eb9413797792a92baf539d8f77aac849cc88d6caa"
+      },
+      {
+        "file": "classic-dark-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "9e5ec1e02f0ea5d60db2494d342a421f4ebe50bee64ac20fd52111c5f4a14ef8"
+      },
+      {
+        "file": "classic-dark-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "409d2355ef2dc1989c3993aa98d9f55e531d367eef0fd371a43f9639666bdaeb"
+      },
+      {
+        "file": "editorial-light-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "55baeaeacccfdb868a47d0d6fa7fd3e6886e84f3428d1f90aeaa529829e19e66"
+      },
+      {
+        "file": "editorial-light-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "f45bad5f50b2ce7e185808a98bbba94ce189eb6fd1e059686b1fed7a50c4550e"
+      },
+      {
+        "file": "editorial-dark-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "4847be717e565084cd28ce9c97fbb6d0b88ee7ead694c8db1c6503a172d4c7bc"
+      },
+      {
+        "file": "editorial-dark-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "5b1926d3b3d42048919b3f3ada068eaa471c208e53967528af241c7b50e918e9"
+      },
+      {
+        "file": "forest-light-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "ca7e15ca7d842650e5c4940479bd23092156ae34fdf81a85c7869f3f8825fd3c"
+      },
+      {
+        "file": "forest-light-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "e07dd53fb75f03475e1026922ae1be10a75bbe1fb311c30fb70a73cbec8f89c8"
+      },
+      {
+        "file": "forest-dark-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "699c450860808c15287cfaa76abfde3dd1542e4cf8f68337aaf461d1601499a4"
+      },
+      {
+        "file": "forest-dark-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "c106ee9b19c73a6505c79ae91a825ac9131ed1b5df9f220f9f924b323f703935"
+      },
+      {
+        "file": "invitation-dark-375.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 375,
+        "height": 1000,
+        "sha256": "b629fa7e88911902c96fca96bccc4599e02769d4bf7689df9ab67a542f3226b4"
+      },
+      {
+        "file": "invitation-dark-1280.png",
+        "kind": "catalog buttons element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 1000,
+        "sha256": "11e612351985c10f4224d9e4a43fd18984717f51b106c117e155f41b4c391c20"
+      },
+      {
+        "file": "caption-firefox-editorial-light-320.png",
+        "kind": "workspace illustration element",
+        "engine": "firefox",
+        "width": 320,
+        "height": 900,
+        "sha256": "66e97ef645f958ac33e72ad5b5dbc78d5337be99c72efcca75f16841eeee599e"
+      },
+      {
+        "file": "caption-firefox-editorial-light-1280.png",
+        "kind": "workspace illustration element",
+        "engine": "firefox",
+        "width": 1280,
+        "height": 900,
+        "sha256": "23ffbf4537a4e0eebc58a3981e900feb06a6c9c960d8d4bf7b976f2efa9e55d5"
+      },
+      {
+        "file": "caption-firefox-midnight-dark-320.png",
+        "kind": "workspace illustration element",
+        "engine": "firefox",
+        "width": 320,
+        "height": 900,
+        "sha256": "03693e0097414d096d5c4f8ed2fcc7c915dd84335e790682556593ed9985095a"
+      },
+      {
+        "file": "caption-firefox-midnight-dark-1280.png",
+        "kind": "workspace illustration element",
+        "engine": "firefox",
+        "width": 1280,
+        "height": 900,
+        "sha256": "363e5ebf8f190b033c0104d43e18d382bcae5907dd052d3d5a49c0e6b32f8783"
+      },
+      {
+        "file": "caption-chromium-editorial-light-320.png",
+        "kind": "workspace illustration element",
+        "engine": "chromium",
+        "width": 320,
+        "height": 900,
+        "sha256": "a6a3f80a8a7736d43e876c3836beb12d28939cb97459e0c7669dc9b16c53f750"
+      },
+      {
+        "file": "caption-chromium-editorial-light-1280.png",
+        "kind": "workspace illustration element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 900,
+        "sha256": "1d574f07f47d23a22d8b6acf76ddb9f7d94132afe90371cf4a9c5feacad2ca9f"
+      },
+      {
+        "file": "caption-chromium-midnight-dark-320.png",
+        "kind": "workspace illustration element",
+        "engine": "chromium",
+        "width": 320,
+        "height": 900,
+        "sha256": "e3301a589c0b289ffce4651dd6d7145f84fb924abfbd884b6a3b30475bfbb1e0"
+      },
+      {
+        "file": "caption-chromium-midnight-dark-1280.png",
+        "kind": "workspace illustration element",
+        "engine": "chromium",
+        "width": 1280,
+        "height": 900,
+        "sha256": "c81336b90704ca499f25eb1264786b8b0996ad8e651429fb6e3fcaad80a6f450"
+      },
+      {
+        "file": "stress-firefox-classic-light-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "firefox",
+        "width": 320,
+        "height": 900,
+        "sha256": "6c9c319034a18d02b4267ed8c7a4bc32c69ca71367aecffe233b3e44ee2630d3"
+      },
+      {
+        "file": "stress-firefox-midnight-dark-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "firefox",
+        "width": 320,
+        "height": 900,
+        "sha256": "2bb93616f53650fb91543d02a4ab03d53bdd75ff6706e43fb83c8fed6217b85f"
+      },
+      {
+        "file": "stress-chromium-classic-light-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "chromium",
+        "width": 320,
+        "height": 900,
+        "sha256": "8667c060b7fb9f56d8081b4cfc21b1b49ed5a75d5ee95703707641d2ff6adfc2"
+      },
+      {
+        "file": "stress-chromium-midnight-dark-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "chromium",
+        "width": 320,
+        "height": 900,
+        "sha256": "a5a9baac12e219964412ad5adea7ba9e3e0c06f708110a32995404e26dba235c"
+      },
+      {
+        "file": "stress-webkit-classic-light-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "webkit",
+        "width": 320,
+        "height": 900,
+        "sha256": "68dc764b3aa83d174a2dde0a19cf743d51cccd092ccb87b34e87ba4d9401d977"
+      },
+      {
+        "file": "stress-webkit-midnight-dark-320.png",
+        "kind": "enlarged text, spacing and RTL workspace illustration element",
+        "engine": "webkit",
+        "width": 320,
+        "height": 900,
+        "sha256": "7062351a5a951a520268e4fe987f4e5db330597c1882b5a9c8b90dfc41a9cf6c"
+      }
+    ]
+  },
+  "corrections": [
+    "Replaced ambiguous plus text with decorative SVG in the square add control.",
+    "Constrained the vertical workspace caption to its flex content area; added regular and enlarged/RTL bounds checks.",
+    "Added group semantics to named branding icon contexts and role/name assertions."
+  ],
+  "limits": [
+    "Finite solid/known-button paint analysis and 17-point two-stop gradient samples, not arbitrary-image/shadow pixel certification.",
+    "Scope covers the installed automated WCAG rules, not all WCAG success criteria.",
+    "All positive incomplete findings are measured or explicitly inactive; deliberately negative fixtures remain rejected.",
+    "No new NVDA/VoiceOver, native-device, actual browser zoom, independent user or hosted Linux visual run.",
+    "Historical independent-app manual results keep their original scope; current tests do not certify arbitrary consuming applications."
+  ]
+}

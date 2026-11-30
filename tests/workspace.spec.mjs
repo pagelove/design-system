@@ -1,16 +1,24 @@
 import {test,expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 import fs from 'node:fs';
 const catalog=JSON.parse(fs.readFileSync('designs/index.json','utf8'));
 const accessible=async page=>{
  await page.evaluate(async()=>{await document.fonts.ready;await Promise.all(document.getAnimations().filter(a=>a.effect?.getTiming().iterations!==Infinity).map(a=>a.finished.catch(()=>{})));});
- expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations).toEqual([]);
+ await scanAccessibility(page);
 };
+async function captionFits(page){
+ const overflows=await page.locator('.feature-art > *').evaluateAll(elements=>elements.map(el=>{
+  const child=el.getBoundingClientRect(),parent=el.parentElement.getBoundingClientRect(),s=getComputedStyle(el.parentElement);
+  return {top:parent.top+parseFloat(s.paddingTop)-child.top,bottom:child.bottom-(parent.bottom-parseFloat(s.paddingBottom)-parseFloat(s.borderBottomWidth)),left:parent.left+parseFloat(s.paddingLeft)-child.left,right:child.right-(parent.right-parseFloat(s.paddingRight))};
+ }));
+ for(const overflow of overflows)for(const [edge,value]of Object.entries(overflow))expect(value,'Illustration text '+edge+' stays inside its padding').toBeLessThanOrEqual(1);
+}
 for(const design of catalog.designs)for(const mode of design.modes) {
  test(`${design.id}/${mode}: full workspace tasks and settings recovery`,async({page},info)=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(`/examples/workspace.html?design=${design.id}&mode=${mode}`);
   await accessible(page);
+  await captionFits(page);
   await page.getByRole('link',{name:'Open collection',exact:true}).click();
   await page.getByLabel('Find a story').fill('not a matching story');
   await expect(page.locator('[data-collection="fieldnotes"] [data-empty]')).toBeVisible();
@@ -68,14 +76,19 @@ for(const design of catalog.designs)for(const mode of design.modes) {
    await page.locator('nav [data-screen="'+screen+'"]').click();
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth),screen+' reflow').toBe(true);
   }
+  await captionFits(page);
   await page.screenshot({path:info.outputPath('workspace-enlarged-rtl.png'),fullPage:true});
   expect(errors).toEqual([]);
  });
  test(`${design.id}/${mode}: remaining previews, fonts and reflow`,async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   for(const url of [`/examples/catalog.html?design=${design.id}&mode=${mode}`,`/examples/quality.html?design=${design.id}&mode=${mode}`,`/designs/${design.id}/preview.html?mode=${mode}`]) {
-   await page.goto(url);await accessible(page);
+   await page.goto(url);
+   // The diagnostic loads nine weights sequentially. fonts.ready can settle
+   // between those loads; wait for the complete diagnostic before scanning.
    if(url.includes('quality')) { await expect(page.locator('#fonts .font-result')).toHaveCount(9);await expect(page.locator('#fonts')).not.toContainText('failed'); }
+   await accessible(page);
+   if(url.includes('quality')) await expect(page.locator('#fonts')).not.toContainText('failed');
    for(const width of [320,768,1440]) {await page.setViewportSize({width,height:900});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth),url+' '+width).toBe(true);}
   }
   expect(errors).toEqual([]);

@@ -1,0 +1,146 @@
+{
+  "time": "2026-11-16T01:20:40.425Z",
+  "localReviewDate": "2026-11-15",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "scope": "Integration completeness, authored guidance and packaging validation; no runtime UI change",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.1"
+  },
+  "sourceReview": {
+    "fixedRevisionRecordedPrivately": true,
+    "filesCompared": 21,
+    "subjectReferences": 11,
+    "privateSourceDistributed": false
+  },
+  "validation": {
+    "cleanInstall": "npm ci --ignore-scripts passed; zero reported vulnerabilities",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "guidance": {
+      "contexts": 6,
+      "guides": 21,
+      "sections": 96,
+      "rejectedFixtures": [
+        "missing root craft guidance",
+        "missing named-design content guidance",
+        "duplicate context section",
+        "stale source in context",
+        "missing standalone handoff",
+        "stale standalone handoff"
+      ]
+    },
+    "stitch": [
+      {
+        "file": ".stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/midnight/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/invitation/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      }
+    ],
+    "runtimeDesignAssetsDependenciesUnchanged": true,
+    "previousReceiptUnchanged": true,
+    "links": {
+      "authoredFiles": 21,
+      "localLinks": 174,
+      "anchors": 9,
+      "result": "pass"
+    },
+    "publicContentScan": "pass",
+    "ignoredInventory": {
+      "areas": 120,
+      "totals": {
+        "TESTED": 68,
+        "PARTIAL": 19,
+        "UNTESTED": 7,
+        "GUIDANCE": 21,
+        "UNSUPPORTED": 5
+      },
+      "localLinks": 414,
+      "ignored": true
+    }
+  },
+  "limits": [
+    "Five proposed craft cases and the expanded agent criteria remain unrun; packaging fixtures are not model trials.",
+    "No new browser run: executable UI, styles, tokens, assets and baselines did not change.",
+    "No live Stitch/Figma import, translation, device or assistive-technology result is inferred.",
+    "General methods are adapted for app design; source installers, personal libraries, external runners and specialized non-app workflows are outside scope."
+  ],
+  "logs": [
+    {
+      "file": "craft-review-install.log",
+      "sha256": "27a4f52ccfcd2db9866ef09238ffcf36f99dd4a09a7658900ff4f7ab6a314b7b"
+    },
+    {
+      "file": "craft-review-build.log",
+      "sha256": "927e96d323d70c3440eb5a307938d425c9fa2bde52600c7c300ab9f2f8b3f537"
+    },
+    {
+      "file": "craft-review-core.log",
+      "sha256": "024384808081d34a0e2307f741cb60654f917857bcd36d45e25922b4e847ff03"
+    },
+    {
+      "file": "craft-review-external.log",
+      "sha256": "4d8d6babf14cc6371a7114df2ecbadb0b82af6f54a9b1a3b0a57c32f13ab94a4"
+    }
+  ]
+}
