@@ -1,0 +1,1207 @@
+{
+  "time": "2026-11-30T17:52:23.553Z",
+  "localReviewDate": "2026-11-30",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "scope": "Approved page-composition, imagery, motion, vertical-acceptance and portable agent-skill adoption",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.22.1",
+    "playwright": "1.64.1",
+    "browsers": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ]
+  },
+  "preserved": {
+    "defaultDesign": "midnight",
+    "defaultMode": "dark",
+    "designs": 5,
+    "modes": 8,
+    "tokenInputs": "unchanged",
+    "dependencyInputs": "unchanged",
+    "linuxVisualBaselines": "unchanged"
+  },
+  "validation": {
+    "pinnedInstall": "pass; zero reported vulnerabilities",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "guidance": {
+      "contexts": 6,
+      "guides": 21,
+      "sections": 96,
+      "standaloneContracts": 63,
+      "skillContexts": 5,
+      "rejectedFixtures": [
+        "missing root craft guidance",
+        "missing named-design content guidance",
+        "duplicate context section",
+        "stale source in context",
+        "missing standalone handoff",
+        "stale standalone handoff",
+        "missing Page composition, imagery and motion",
+        "stale Page composition, imagery and motion",
+        "missing Responsive Component Behavior and Visual Acceptance",
+        "stale Responsive Component Behavior and Visual Acceptance",
+        "stale skill catalog",
+        "stale skill context",
+        "missing skill route",
+        "missing skill attribution",
+        "missing DESIGN.md in llms-full.txt",
+        "missing docs/designs.md in llms-full.txt",
+        "missing docs/polish.md in llms-full.txt",
+        "missing docs/responsive.md in llms-full.txt",
+        "missing docs/identity-and-sharing.md in llms-full.txt",
+        "missing docs/foundations.md in llms-full.txt",
+        "missing docs/components.md in llms-full.txt",
+        "missing docs/document-first.md in llms-full.txt",
+        "missing docs/games.md in llms-full.txt",
+        "missing docs/accessibility.md in llms-full.txt",
+        "missing docs/patterns.md in llms-full.txt",
+        "missing docs/formats.md in llms-full.txt",
+        "missing docs/support.md in llms-full.txt",
+        "missing docs/content.md in llms-full.txt",
+        "missing NOTICE.md in llms-full.txt",
+        "missing DESIGN.md in designs/classic/llms-full.txt",
+        "missing docs/designs.md in designs/classic/llms-full.txt",
+        "missing docs/polish.md in designs/classic/llms-full.txt",
+        "missing docs/craft.md in designs/classic/llms-full.txt",
+        "missing docs/responsive.md in designs/classic/llms-full.txt",
+        "missing docs/identity-and-sharing.md in designs/classic/llms-full.txt",
+        "missing docs/foundations.md in designs/classic/llms-full.txt",
+        "missing docs/components.md in designs/classic/llms-full.txt",
+        "missing docs/document-first.md in designs/classic/llms-full.txt",
+        "missing docs/games.md in designs/classic/llms-full.txt",
+        "missing docs/accessibility.md in designs/classic/llms-full.txt",
+        "missing docs/patterns.md in designs/classic/llms-full.txt",
+        "missing docs/formats.md in designs/classic/llms-full.txt",
+        "missing docs/support.md in designs/classic/llms-full.txt",
+        "missing NOTICE.md in designs/classic/llms-full.txt"
+      ]
+    },
+    "fullBrowserRun": {
+      "startTime": "2026-11-30T17:29:47.711Z",
+      "duration": 508720.96499999997,
+      "expected": 279,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalCaptureRerun": {
+      "startTime": "2026-11-30T17:38:58.115Z",
+      "duration": 45176.745,
+      "expected": 25,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "rerunLimit": "25 overlapping Chromium composition cases after capture-only readiness fix; not additional unique scenarios",
+    "newCompositionCases": 75,
+    "accessibility": {
+      "scans": 72,
+      "violations": 0,
+      "incompleteScans": 0,
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "limit": "Finite scans, not complete accessibility certification"
+    },
+    "geometry": [
+      {
+        "widthOrState": 320,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          305,
+          320
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 375,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          360,
+          375
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 767,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          752,
+          767
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 768,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          753,
+          768
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 769,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          754,
+          769
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 1024,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          1009,
+          1024
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 1280,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          1040,
+          1200
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": 1768,
+        "measurements": 72,
+        "mainClientWidthRange": [
+          1040,
+          1200
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      },
+      {
+        "widthOrState": "200%-root-text",
+        "measurements": 72,
+        "mainClientWidthRange": [
+          305,
+          320
+        ],
+        "maxPageOverflow": 0,
+        "clippedTextFindings": 0
+      }
+    ],
+    "shortHeightChecks": {
+      "width": 1024,
+      "heights": [
+        511,
+        512,
+        513
+      ]
+    },
+    "noScriptViewport": {
+      "width": 375,
+      "height": 844
+    },
+    "skill": {
+      "frontmatter": "pass",
+      "relocatedWholeFolder": "pass",
+      "localReferences": 8,
+      "sourceMatchingContexts": 5,
+      "licenseAndNotices": "preserved",
+      "hostDiscovery": "not run",
+      "modelTrial": "not run"
+    },
+    "officialModeGuideLint": {
+      "guides": 9,
+      "errors": 0,
+      "warningsPerGuide": 103,
+      "acceptedWarning": "Unused palette roles remain available"
+    },
+    "supplementalStyleInspection": {
+      "rawResult": "style conflicts flagged",
+      "scopedResult": "pass with 2 warnings",
+      "exemptedRules": [
+        "palette-purple",
+        "few-pictures",
+        "still-page",
+        "focal-point"
+      ],
+      "reason": "Preserve approved design identity and contextual media/motion/type choices",
+      "remainingWarnings": [
+        "useful header separator",
+        "no relevant video"
+      ]
+    },
+    "supplementalSourceLint": {
+      "failures": 0,
+      "warnings": 2,
+      "retained": [
+        "contextual more than a phrasing",
+        "forced-colors action border"
+      ]
+    }
+  },
+  "visualReview": {
+    "reviewer": "implementing agent",
+    "browser": "chromium",
+    "captured": 78,
+    "inspected": 78,
+    "fullPages": 60,
+    "viewportCaptures": 18,
+    "defaultWidths": [
+      320,
+      375,
+      768,
+      1024,
+      1280,
+      1768
+    ],
+    "allModeWidths": [
+      375,
+      1280
+    ],
+    "viewportHeight": 900,
+    "states": [
+      "full-page",
+      "opening",
+      "middle",
+      "ending"
+    ],
+    "settling": "fonts ready; images scrolled into view and decoded before capture",
+    "finding": "No unresolved clipping or grouping defect identified in the inspected set",
+    "records": [
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-classic-light-1280-page.png",
+        "sha256": "3729541399e4cf4fd053b52f72bf23ef58735f2dcbe34a8826c2ce53a99e609f",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-classic-light-1280-page.png",
+        "sha256": "e10258c9e311e6bc115df26cbc38e6402def7284506c375a0902e00d1c54378a",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-classic-light-1280-page.png",
+        "sha256": "b2ee11b27f21113e1f4e8e7dda6120dc4642aa2b61cac89a8b1f71b018f0a3b6",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-classic-dark-1280-page.png",
+        "sha256": "ce2c24e82219bd113c9595566088c2cccc347cf250247eee8ff6bbcedd48b102",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-classic-dark-1280-page.png",
+        "sha256": "5cbb19fe6ce7584690c11e77ef6a2ab9d295e7b9e910cac075a1c04351ff1bed",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-classic-dark-1280-page.png",
+        "sha256": "30048baad919f1f335bab12962abd00fef01982ea4f227be437a4f67e0342cda",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-light-1280-page.png",
+        "sha256": "9b47b91b060cbcd6f60cf9eee033adb1c251463e569a4ea018c971dc41c82767",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-editorial-light-1280-page.png",
+        "sha256": "1d82e3c9cc1b4037f0d12681211b54971d6a6d3cbcaad69acf5c1640f11b92c2",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-editorial-light-1280-page.png",
+        "sha256": "b5734ced8d4f709d564a77f31023ecc2ddfe23e0ce7be275adc88c7fd85a8a10",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-dark-1280-page.png",
+        "sha256": "ff2040a0ec520300fb871591e9b000badd499083ab2117ba61be514053a08a11",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-editorial-dark-1280-page.png",
+        "sha256": "45a558cd1808c9d0d5e04e16d5f39f7bfc376523aa2c6a41e447ed1b838ee3bc",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-editorial-dark-1280-page.png",
+        "sha256": "bcfaea07b1c2b375c0b77bb958c44f46334f3958e09255613ea6a62a76522c34",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-forest-light-1280-page.png",
+        "sha256": "301d98815b78bd594bcdf5b82f36dc4c871fa4497e6df697b0d7456d255a76eb",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-forest-light-1280-page.png",
+        "sha256": "d624e1c3f94a9cd15d87c302df9c47aa47c71687d2be376a5ab8480bb25b4be7",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-forest-light-1280-page.png",
+        "sha256": "403ac53f16f0428f5000e9bbd554c1eceda75230d991a6e357335caa3a7e9407",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-forest-dark-1280-page.png",
+        "sha256": "29088fdc85a7a29335776c4f7d35c3c769aaf2c39f38ea91133d7b287f1178d3",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-forest-dark-1280-page.png",
+        "sha256": "028473999b952d5e1d0f0c9959983470035de6597b6f5b32d3421842eec1563f",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-forest-dark-1280-page.png",
+        "sha256": "fd68cc97bcdd56dc37eb6c94ade6769cb5b85285cc5c13a106adab313ac7b59b",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-1280-page.png",
+        "sha256": "239a927ae6f9267dcdf3929d0306840f8e3274f8d669b5b15a9500e5cbe8f3cc",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-1280-page.png",
+        "sha256": "4a713ac2d84b11212b8bb7f8563349ac7ffb45a77308733ae562f9b69529dd38",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-1280-page.png",
+        "sha256": "c3a916d57025b91da0778bfb9cd8e8c44335fd08a887d052f238831f59c59d7b",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-dark-1280-page.png",
+        "sha256": "e30c8ed8ad0a0399bb75646214414de2ceed8f2e0f3ef568999d6128d92bea9c",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-invitation-dark-1280-page.png",
+        "sha256": "e9cf5800782591123543fcc63e684bba29caae7ba15767197a89fa093e60d87f",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-invitation-dark-1280-page.png",
+        "sha256": "7d5ff0479a93f201ea0c53e4cee4b6e69c63d52996a605d02244589d51bb2da3",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-classic-light-375-page.png",
+        "sha256": "46d5a3e0980035cdeb9db1464aba207d76cbf53b59d659ec05b53e505f533dae",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-classic-light-375-page.png",
+        "sha256": "574c6199e5dbdf87a185f01af143f848ea790b850c5e6baca76eeb3b6538d8d5",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-classic-light-375-page.png",
+        "sha256": "9d25466e27e655bd37bf03dcd1e17734487149274ef342114ff2423356a28064",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-classic-dark-375-page.png",
+        "sha256": "ac762ad65302b07a8ee65b4243e7ff1b0e620c840f95a8766ef7bd3b48c094cc",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-classic-dark-375-page.png",
+        "sha256": "ef62cb608562c320a5002df98efb62cdaab57ba181378a3a58cc288bf939bad2",
+        "inspected": true
+      },
+      {
+        "design": "classic",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-classic-dark-375-page.png",
+        "sha256": "89715fc4d43760dfd77d640f9bba6f55adc83a76d3f5456e50cfa7ec16768bdd",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-light-375-page.png",
+        "sha256": "74874adca686c026e950c4b7668a16f91791f085f3ff0c4a961051475c045640",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-editorial-light-375-page.png",
+        "sha256": "9590ae91ea1d6419ac5e0c67db2a833e4d89cd2265aee1b47cde6fd78a8a4dd1",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-editorial-light-375-page.png",
+        "sha256": "44a8daad99a77581d8adcdcb5d4bc03439418485327e5a0e939fe76091baccff",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-dark-375-page.png",
+        "sha256": "0ef7fa6c2f8c62010f24ba666892fbadecc2221308383610456c409617e88b28",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-editorial-dark-375-page.png",
+        "sha256": "d9a8d576802ae09b09025fd908181a57306a23afec95385f7020069f3089f886",
+        "inspected": true
+      },
+      {
+        "design": "editorial",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-editorial-dark-375-page.png",
+        "sha256": "ad1531d5b2b42108b19a281c28758f8f1a2962503bfb241f8179b7b757905d1b",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-forest-light-375-page.png",
+        "sha256": "f51356dd94f4d7d9d66c0a404da878f78ae6d829e779ade747c406ca298d9042",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-forest-light-375-page.png",
+        "sha256": "373d570fdc4da180b74642d10f928e027e2c246ddb85d8a24568c2afb87f38f7",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "light",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-forest-light-375-page.png",
+        "sha256": "7a46d2d11e73433c8e614d0884e73b9e81e668a0079a794b059b466ed7af1ebc",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-forest-dark-375-page.png",
+        "sha256": "235ab5cd4e716e76c65e9fd3b0f54b4d80704c5a93b8dcb611c0702843fe9a40",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-forest-dark-375-page.png",
+        "sha256": "570aab613036b6aca08edbc33168a407960c46ca0ff04eb26922cd39ce08d9e2",
+        "inspected": true
+      },
+      {
+        "design": "forest",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-forest-dark-375-page.png",
+        "sha256": "6cc738d86061dac14fa2388e6acdfc8e105282be726fcc703b718479a360eab4",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-375-page.png",
+        "sha256": "c356e647471b4f83573682d582e03f78986119a98a90aad8401bea5338a30fea",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-375-page.png",
+        "sha256": "1e410c34e141a7ac4410e40520057fa0a3822ee94b1807792ed942e5ec016d65",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-375-page.png",
+        "sha256": "b59d5c46821a4039c5aab449b273dcdc127f0d71b8d41ca910c90f0c78efbc46",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-dark-375-page.png",
+        "sha256": "226c53a7bfd4bc9e8e51b41ae88e4ff0cd7e705cfc577a7c44d185be5f9df253",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-invitation-dark-375-page.png",
+        "sha256": "7bb1215e21c285faa3a210d50883ac875d5ebebad6245484b6178f0dd72a71e8",
+        "inspected": true
+      },
+      {
+        "design": "invitation",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-invitation-dark-375-page.png",
+        "sha256": "cf62f5df4fb4bd85d20ed8b055d09a5d834059130a65d4f4d87be4d8dd174c7d",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 320,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-320-page.png",
+        "sha256": "f91b059aa48540816d1cfac430328ee8500d250b52cf8d7b4588b3f9cb7cf954",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 320,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-320-page.png",
+        "sha256": "caa380657795e4f0d948c210db303d671b580fe296c2d119d98749f988032310",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 320,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-320-page.png",
+        "sha256": "e9d5d3cd8425acdec4b67fc4dd6598b8cd4696f454da345560f6724d162294ce",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-768-page.png",
+        "sha256": "357f1c973f8f0774ed2744076c6af15c57d54cbec3472f403df4be47f2d2f84d",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-768-page.png",
+        "sha256": "da944ac2959a23008ba2038ff709c75575f8ce78e97f53a958b2bb2ac59896a9",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-768-page.png",
+        "sha256": "8af8092cc84630f2321dd54437d83f42724d57b06bf44063bcc6f28ff8193f0c",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1024,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-1024-page.png",
+        "sha256": "1d5df600e48b805f718479e89726bc50f8782312127218ce3c362d1c498dcd7d",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1024,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-1024-page.png",
+        "sha256": "f31fb4b223bd2cdb4c044b8f85c9b10945aad39fba6f94a8bcbe265483bc99be",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1024,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-1024-page.png",
+        "sha256": "4d57094ae51ee9fa75734dfb6dc020446efd0b9e309a89119ae4571e20498353",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-midnight-dark-1768-page.png",
+        "sha256": "e2b1475540a06291de9acfd5337f9ba2f364a38700ae0981147e40dac846ad68",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-editorial-midnight-dark-1768-page.png",
+        "sha256": "a3e06110df955ea370973e52cd9905b0a7174b6c0106bb7e075aa5b9723b3165",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1768,
+        "height": 900,
+        "position": "full-page",
+        "artifact": "composition-invitation-midnight-dark-1768-page.png",
+        "sha256": "77ea18c3482174fe4f2f43e413887a96492706fd72f8458e4e0e653141d5262d",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-midnight-dark-1280-opening.png",
+        "sha256": "26751dd170d6932ffd606ffbd3f775b65c0fef0f993024484e1158b92510e6b5",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-editorial-midnight-dark-1280-opening.png",
+        "sha256": "c3bcc593659c5ba8fd6e3d0f74b0a2c270c46bcac1306594234bc686065f7ad4",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-invitation-midnight-dark-1280-opening.png",
+        "sha256": "9d2ad638b895d072c09c7e86ec1993285d1a4f67f2987cef0f80eb656e705a4d",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 555,
+        "artifact": "composition-midnight-dark-1280-middle.png",
+        "sha256": "ce2450ca1fe8131768b4fed04df258d551b524f910e64dbfecefa811b296ce2a",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 481,
+        "artifact": "composition-editorial-midnight-dark-1280-middle.png",
+        "sha256": "96f1a48c7f5c895096a2441d2bf5fe654a3c7a5c28e8ce77a01d7c4b8e9b895c",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 328,
+        "artifact": "composition-invitation-midnight-dark-1280-middle.png",
+        "sha256": "9e6fcf08780a124330501ed781c66bddf9de9d554babb63a171f3232d2d0ea73",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 1280,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 1110,
+        "artifact": "composition-midnight-dark-1280-ending.png",
+        "sha256": "9f95e67873c5835f4b2229bb3cf20aeed5526a1be69399896fb2e9d704ba1749",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 1280,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 962,
+        "artifact": "composition-editorial-midnight-dark-1280-ending.png",
+        "sha256": "ee20120f2eee9fd5ad68e3829b3b71cadacb5d4ffd4032d48aa40f7d220002e7",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 1280,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 656,
+        "artifact": "composition-invitation-midnight-dark-1280-ending.png",
+        "sha256": "1eed12024a3d8b96a40097fa16031ff1e08da09ae2120928f5029622e280051b",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-midnight-dark-375-opening.png",
+        "sha256": "25d22b379c0e3fcbc26773444a68333116a3781c1201bd2a1a46efd723299ffe",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-editorial-midnight-dark-375-opening.png",
+        "sha256": "d6ae1a56a2e000d1439891b17c67e8e836adf5598d2739635eeacb963db141c5",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "opening",
+        "scrollY": 0,
+        "artifact": "composition-invitation-midnight-dark-375-opening.png",
+        "sha256": "c0cbd9f342d6fe108c7ef04b2e23280d6d8a9c9b5fd3f39602db92668bcf1de2",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 833,
+        "artifact": "composition-midnight-dark-375-middle.png",
+        "sha256": "ad577e23170ea26d25e9ea4d724bbb3aae12675c57dbed8b288331686b402b46",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 771,
+        "artifact": "composition-editorial-midnight-dark-375-middle.png",
+        "sha256": "72e9d4e50ce1ec57b81f1f3af0bb54fa66191c118a24f0bee03cec28efae9af0",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "middle",
+        "scrollY": 632,
+        "artifact": "composition-invitation-midnight-dark-375-middle.png",
+        "sha256": "56da7be547270aa6690ac128775dd2007ec1788021c091c075a4fbb276092ec9",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition",
+        "width": 375,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 1665,
+        "artifact": "composition-midnight-dark-375-ending.png",
+        "sha256": "9b5c15ee250fe2ae9f47ef5ae0644b6bb5d917f6b9545abdfbaa57919fcfe453",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-editorial",
+        "width": 375,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 1541,
+        "artifact": "composition-editorial-midnight-dark-375-ending.png",
+        "sha256": "24a837b65b7bc0f44cec0aa44afc34c3e0fe62b8ab69d482d76feaa1b4a5810a",
+        "inspected": true
+      },
+      {
+        "design": "midnight",
+        "mode": "dark",
+        "page": "composition-invitation",
+        "width": 375,
+        "height": 900,
+        "position": "ending",
+        "scrollY": 1263,
+        "artifact": "composition-invitation-midnight-dark-375-ending.png",
+        "sha256": "da5532a9b0322e79c273ceb1d70d25b984f428705d8d917747f8b04ed9c9476f",
+        "inspected": true
+      }
+    ],
+    "limit": "One agent reviewing fixed English fixtures; automated stress states are separate from this screenshot set"
+  },
+  "fixes": [
+    "Enlarged-text heading, quotation padding and schedule reflow",
+    "Firefox native select reset synchronized on pageshow",
+    "Lazy-image readiness before full-page capture"
+  ],
+  "rawEvidence": [
+    {
+      "artifact": "browser-full-results.json",
+      "sha256": "48b52417d9aec75fadb116a7dfc601b1d9c4ef7ac069dd4c32be3199b94709ae",
+      "storage": "local ignored evidence"
+    },
+    {
+      "artifact": "browser-capture-final-results.json",
+      "sha256": "cc3f0e6370633c7ad42a55cccb9585670c9ff3381da1f2c06b25f0db420875d3",
+      "storage": "local ignored evidence"
+    },
+    {
+      "artifact": "core-final.log",
+      "sha256": "f0ae12dbff5a584755459d2235204c261e07aca580c0f930c1625f7f29a9c663",
+      "storage": "local ignored evidence"
+    },
+    {
+      "artifact": "external-final.log",
+      "sha256": "802452aef79de354ea90ea664a120ef4d9d6d5462a5a83b6569d00952fea5521",
+      "storage": "local ignored evidence"
+    },
+    {
+      "artifact": "install.log",
+      "sha256": "1c6d7cbfd6ae8c63a42e5345808dbfb1f4046c41723e9f49092314dc96934e80",
+      "storage": "local ignored evidence"
+    }
+  ],
+  "limits": [
+    "No hosted Linux run or Linux-only pixel comparison",
+    "No actual browser zoom, physical device or assistive technology session",
+    "No live Stitch/Figma import",
+    "No host-level skill discovery or new independent model trial",
+    "No causal quality improvement claim",
+    "No approved translation or arbitrary external-media performance/rights validation"
+  ],
+  "report": "reference/COMPOSITION-REVIEW.md",
+  "distributionIntegrity": "audit/files.sha256"
+}

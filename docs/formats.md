@@ -5,6 +5,7 @@ Shared foundation/semantic JSON, designs/catalog.json and each designs/<id>/desi
 ## Supported representations
 
 - Markdown and plain text: human/agent guidance and context bundles. README and AGENTS.md are entry points. `llms.txt` is an optional documentation index, not a guaranteed ingestion mechanism.
+- Optional agent skill: copy the complete `skills/pagelove-design/` folder to a compatible host's skills directory. Its authored entry point routes to a generated catalog and five source-matching context snapshots with retained licenses. It supplies guidance, not runtime CSS, fonts, proprietary imports or proof of model adherence. A task's current checkout takes precedence over an older installed snapshot.
 - JSON: canonical design interchange and resolved exports. This is a design-tool requirement, not a new default for application domain data.
 - JSON Schema: `schemas/semantic.schema.json` describes the semantic source's shape and alias syntax using draft 2020-12. Alias resolution is separately checked by the build. Other interchange outputs do not claim this schema applies to them.
 - DTCG 2025.10: typed color, dimension, number, font, duration, cubic-bezier, gradient and shadow values. Load a design's `foundations.tokens.json` plus exactly one of its available mode files. Appearance aliases inherit the target type. Transition durations use duration objects; relative tracking uses numbers with CSS extensions. No-shadow is represented as a transparent zero-size shadow, with the original CSS none preserved in extensions. Unsupported CSS conversions stop the build instead of inventing a DTCG type. Modes are separate files rather than an invented DTCG theme field. Specification: https://www.designtokens.org/TR/2025.10/format/.
@@ -25,6 +26,8 @@ The [identity and sharing kit](identity-and-sharing.md) adds editable SVG text s
 Preserve originals when supplied, document licensing/provenance and provide portable exports where useful. Do not rename JSON to `.fig`, `.sketch` or another proprietary extension and claim native compatibility. Add a generation path, a bounded validation check and an explicit loss/limitation note for every new adapter.
 
 File readability does not guarantee automatic discovery or accurate visual interpretation. Supply a short entry point, relevant examples and explicit values. Keep guidance concise enough to load by task rather than requiring an entire repository in one context window.
+
+Design and Stitch guides embed a compact copy/design contract so the essential rules travel with one file. Paths mentioned in their prose refer to the repository root; they do not trigger automatic tool access. For the full method, supply the selected design's `llms-full.txt`, or add [craft](craft.md) and [content](content.md). Token dictionaries encode visual values, not prose guidance. Normal core validation checks source parity in every context bundle and the compact contract in every design/mode guide; these checks do not measure model compliance.
 
 ## Consumer checks
 

@@ -8,6 +8,13 @@ This directory retains public-safe change history and check results. Records des
 | --- | --- |
 | [CHANGELOG.md](CHANGELOG.md) | Scoped plans and implementation batches, with UTC timestamps and verification |
 | [files.sha256](files.sha256) | SHA-256 hashes of distributed tracked/unignored files; excludes the manifest itself |
+| [Accessibility scan policy checks](accessibility-policy-checks.json) | Complete installed WCAG A/AA rule scope, shared incomplete-result gate, negative fixtures and reviewed markup/layout repairs |
+| [Override and state checks](override-state-checks.json) | Consumer CSS guard, native painted contrast, deliberate failure fixture and actual button-state image review |
+| [Composition and skill checks](composition-checks.json) | Three-engine page checks, actual vertical screenshot review, generated contracts and isolated skill-package validation |
+| [Copy/design text-trial checks](craft-trials-checks.json) | Five isolated text cases, twenty reviewed criteria, input/output integrity and explicit comparative/visual limits |
+| [Copy/design goal-review checks](craft-goals-checks.json) | Required sixteen-section context contract, 36 rejection fixtures, compatibility and open behavioral evidence |
+| [Copy/design integration review checks](craft-integration-checks.json) | Persistent context/guide checks, six broken-bundle regressions and source-coverage review limits |
+| [Copy and design guidance checks](craft-checks.json) | Documentation propagation, local links, format validators and explicit unrun behavioral cases |
 | [Responsive component checks](responsive-checks.json) | Six-layout reference, three-engine width/state checks and explicitly inspected screenshot coverage |
 | [Crash-fix review checks](firefox-crash-review.json) | Version-drift rejection, strengthened scan coverage and remaining Linux acceptance |
 | [Firefox crash checks](firefox-crash-checks.json) | Reproduced label-reference crash, stable test-runner mitigation and regression results |

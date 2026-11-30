@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 import fs from 'node:fs';
 import {auditResponsiveLayout} from './helpers/responsive-audit.mjs';
 const catalog=JSON.parse(fs.readFileSync('designs/index.json','utf8'));
@@ -39,7 +39,7 @@ for(const design of catalog.designs)for(const mode of design.modes)test(`${desig
     await expect(page.locator('#name-error')).toBeVisible();await expect(page.locator('#invoice-name')).toBeFocused();
     await expect(page.locator('#save')).toHaveCSS('color',rgb(values['button-strong-text']));
     await audit(page,records,'edit-dialog/validation');
-    if(width===375){const modalAxe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();expect(modalAxe.violations).toEqual([]);await info.attach('dialog-accessibility',{body:Buffer.from(JSON.stringify(modalAxe)),contentType:'application/json'});}
+    if(width===375)await scanAccessibility(page,{name:'dialog-accessibility'});
     if(capture)await page.locator('#edit-dialog').screenshot({path:info.outputPath(`${width}-dialog.png`)});
     await page.keyboard.press('Shift+Tab');await expect(page.locator('#save')).toBeFocused();
     expect(await page.locator('#save').evaluate(el=>parseFloat(getComputedStyle(el).outlineWidth))).toBeGreaterThan(0);
@@ -54,8 +54,7 @@ for(const design of catalog.designs)for(const mode of design.modes)test(`${desig
   await page.locator('#album').selectOption({label:'Family photographs — autumn collection'});await audit(page,records,'long-destination');
   await page.locator('#next').focus();await page.keyboard.press('Enter');await expect(page.locator('#week')).toHaveText('9–15 Nov 2026');await audit(page,records,'next-week');
   await page.locator('#edit').click();await page.locator('#invoice-name').fill('Materials for the autumn community workshop');await page.locator('#save').click();await expect(page.locator('#invoice-title')).toHaveText('Materials for the autumn community workshop');
-  const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
-  expect(axe.violations).toEqual([]);await info.attach('accessibility',{body:Buffer.from(JSON.stringify(axe)),contentType:'application/json'});
+  await scanAccessibility(page);
   await page.goto(url+'&size=200&dir=rtl&spacing=expanded');await ready(page);await page.locator('#view').click();
   await audit(page,records,'200%-text/RTL/spacing',{allowLongLabels:true});
   const selection=page.locator('.selection-label');

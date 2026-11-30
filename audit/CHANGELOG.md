@@ -436,3 +436,137 @@
 - Change: Marked checkbox label text as a flexible word-preserving item and allowed the complete group to wrap. Tightened the document diagnostic to account for reserved scrollbar space and added an explicit label-container assertion and enlarged-label captures.
 - Verification: All 27 affected Windows cases pass across three engines. Nine additional screenshots were opened and inspected: enlarged selection labels in all eight modes plus normal-size Midnight bulk actions. Original failed Linux evidence is retained; hosted revalidation is required before merge. No disabled checks, relaxed overflow tolerance, hidden content, palette changes or baseline updates.
 - Evidence: Hosted follow-up in audit/responsive-checks.json and reference/RESPONSIVE-REVIEW.md. Final sequential generation, core validation and external consumer checks pass; their hashes are recorded with the correction receipt.
+
+## DS-043 — Copy and design practice integration plan
+
+- UTC: 2026-11-16T00:56:22Z
+- Actor: Codex
+- Request: Apply relevant copy and design best practices to the public collection.
+- Findings: Existing guidance covers accessible components, polish and responsive review, but gives less direction on scoped refinement, subject-specific composition, evidence-backed claims, uncertain outcomes, localization and controlled visual comparisons. Some existing example language assumes capabilities that must instead be verified for each app.
+- Plan: Write public-safe, independently expressed guidance grounded in these needs; integrate it into content, polish, responsive review, agent entry points and generated design/Stitch/context guides. Preserve selected designs, existing behavior, license boundaries and repository-link policy. Validate generation, existing consumers and documentation links; record exactly what was and was not executed.
+- Verification: Pending.
+
+## DS-044 — Copy and design practices integrated and verified
+
+- UTC: 2026-11-16T01:07:24.009Z
+- Actor: Codex
+- Plan reference: DS-043.
+- Change: Added scoped craft guidance, factual and state-specific content rules, localization and preference boundaries, a content-review template and five unrun cases. Updated discovery/contribution/agent entry points, controlled screenshot evidence requirements and generated handoffs. Private source files, identifiers, tools and evaluation results were not distributed.
+- Verification: Clean pinned installation reports zero vulnerabilities. Generation, core and independent format/framework validators pass. Exact shared guidance is present in all six context bundles; all 21 design/Stitch guides carry the handoff. Nine emitted mode-guide lint checks have zero errors; unused palette warnings remain documented. Local links/anchors and privacy/repository-link scans pass; the ignored inventory now distinguishes 120 documented areas.
+- Limits: Documentation/generator-input change only; no runtime UI or baseline changed, so browser tasks were not rerun. Five craft cases and new agent criteria remain unrun, with no claimed model-quality improvement or live import. Existing manual/device acceptance limits remain.
+- Evidence: reference/CRAFT-REVIEW.md and audit/craft-checks.json. Changes are local and uncommitted; no push.
+
+## DS-045 — Copy and design integration completeness review plan
+
+- UTC: 2026-11-16T01:13:17Z
+- Actor: Codex
+- Request: Review the integration again for completeness.
+- Findings: Shared guidance reaches the current bundles, but normal validation does not require its presence. Standalone guides summarize only part of the contract. Error-cause evidence, consent consequences, localization details and review-only scope need clearer wording; illustrative decisions need calibration examples.
+- Plan: Compare a fixed source revision privately, document adoption boundaries, strengthen the shared guidance and standalone handoff, add a persistent distribution check with broken-bundle regressions, and regenerate all consumer guides. Preserve design values, runtime behavior, dependencies, defaults and publication boundaries. Keep earlier receipts intact and record this review separately.
+- Verification: Pending generation, core/external checks, targeted negative cases, link/privacy inspection and inventory/hash refresh. No independent model trial or UI change is planned.
+
+## DS-046 — Copy/design integration review completed
+
+- UTC: 2026-11-16T01:20:40.425Z
+- Actor: Codex
+- Plan reference: DS-045.
+- Change: Compared fixed source coverage; clarified scope, evidence, asset and localization decisions; added worked examples and a controlled case protocol. Expanded the standalone craft contract and consumer handoff. Added persistent context/guide validation with six broken-bundle rejection cases and updated contributor checks.
+- Verification: Clean pinned install reports zero vulnerabilities. Build, core and external validators pass. Six context bundles contain 96 source-matching sections; 21 design/Stitch guides carry the standalone contract. All six negative packaging fixtures are rejected. Nine mode guides have zero official lint errors and the existing unused-palette warnings. Local links/anchors, public-content boundaries and unchanged runtime/design/default checks pass.
+- Limits: Five proposed agent cases remain unrun; packaging checks do not prove model behavior or improvement. No UI change or new browser, live-import, language, device or assistive-technology evidence. Earlier receipts are preserved.
+- Evidence: reference/CRAFT-INTEGRATION-REVIEW.md and audit/craft-integration-checks.json. The local ignored inventory retains 120 areas and unchanged status totals. Changes are uncommitted; no push.
+
+## DS-047 — Integration goal analysis plan
+
+- UTC: 2026-11-16T01:37:00Z
+- Actor: Codex
+- Request: Analyze integration goals, identify gaps against those goals and fix them.
+- Findings: Older absolute style language conflicts with brief-led customization; consumers lack a clear selection-versus-customization route. A reproduced omission of responsive guidance passes the current context check (95 sections rather than 96). Packaging evidence does not establish agent behavior, and the broad completion wording needs a goal-specific assessment.
+- Plan: Align collection defaults and authorized customization without changing current designs; make the complete context contract explicit and reject omitted support guidance; provide concise task handoffs and goal-based acceptance. Preserve earlier receipts. Prepare reproducible behavioral inputs; run additional independent trials only with user authorization and report their actual scope.
+- Verification: Pending canonical regeneration, targeted omission regressions, core/external checks, links, public-content boundaries and evidence inventory.
+
+## DS-048 — Goal-based integration gaps corrected
+
+- UTC: 2026-11-16T01:44:20.152Z
+- Actor: Codex
+- Plan reference: DS-047.
+- Change: Reconciled collection aesthetic defaults with authorized app customization in agent, foundation, design-authoring, polish and generated guides. Clarified short-action wrapping, added a concrete README handoff, and required all sixteen context sources. Preserved earlier evidence and separated repository acceptance from behavioral effectiveness.
+- Verification: Clean pinned install, build, core and external checks pass. All six contexts contain 96 source-matching sections and all 21 guides retain the compact contract. All 36 missing/duplicate/stale packaging fixtures are rejected. The previously accepted responsive-section omission now fails. Nine mode-guide lint checks have zero errors with the existing unused-palette warnings. Links, public-content boundaries, runtime/default preservation and hashes were checked.
+- Limits: Five frozen, reviewer-separated behavioral inputs are prepared but no new model run is claimed. No app runtime change or new browser, live import, translation, device or assistive-technology evidence. Improved model output is not established by packaging tests.
+- Evidence: reference/CRAFT-GOALS-REVIEW.md and audit/craft-goals-checks.json. The ignored inventory retains 120 areas with unchanged statuses. Changes are local and uncommitted.
+
+## DS-049 — Five authorized isolated text trials reviewed
+
+- UTC: 2026-11-16T01:50:57.219Z
+- Actor: Codex
+- Plan reference: DS-047; the user subsequently approved five additional independent sub-agent trials.
+- Execution: One fresh context per case with frozen task/guidance, no parent conversation and no reviewer criteria supplied. Retained exact outputs and reviewed twenty predeclared constraints for scope, unknown outcomes, factual claims, localization and authorized redesign. All five text screens met those constraints. Thirteen suggested Polish count/category pairs also passed Node Intl.PluralRules checks.
+- Evidence: reference/craft-trial-results.json, audit/craft-trials-checks.json and the updated reference/CRAFT-GOALS-REVIEW.md. Input/guidance hashes match the tested files. Earlier pre-trial receipts remain intact.
+- Limits: One response per case, one host, no baseline, model snapshot/settings unavailable and no blinded second reviewer. Brief/wrapper constraints also guide outputs; no causal improvement claim. No UI implementation, rendering, live import, approved translation or ICU message execution. The three original implementation briefs are separate from this screening.
+- Inventory: K03 is PARTIAL; 120 areas now total 68 TESTED, 20 PARTIAL, 6 UNTESTED, 21 GUIDANCE and 5 UNSUPPORTED. Current work remains local and uncommitted.
+
+## DS-050 — Page composition and agent delivery integration plan
+
+- UTC: 2026-11-30T17:08:12Z
+- Actor: Codex
+- Request: Implement the approved adoption list following the frontend-skill comparison.
+- Plan: Add purpose-led openings and three working page compositions; specify imagery, motion and vertical visual acceptance; adapt typography/navigation rules to the existing designs; package an optional agent entry point with generated references. Propagate the compact contract to all design/Stitch guides and complete contexts. Preserve Midnight/dark, existing tokens and earlier integration work.
+- Verification: Pending pinned installation, generation, core/external validation, missing/stale packaging regressions, isolated skill-package validation, browser tasks and actual screenshot review. New comparative agent trials, live proprietary imports and physical device/assistive-technology trials are outside this change.
+
+## DS-051 — Page composition and portable agent guidance delivered
+
+- UTC: 2026-11-30T17:50:32Z
+- Actor: Codex
+- Plan reference: DS-050.
+- Change: Added purpose-led openings, imagery and motion contracts, three optional working page compositions and full-page vertical acceptance. Added an authored agent entry point with generated design contexts/catalog and preserved attribution. Updated contributor/consumer entry points and all design/Stitch guides. Midnight/dark, all five designs/eight modes, existing token/dependency inputs and visual baselines remain unchanged.
+- Corrections: Fixed enlarged-text heading/padding/schedule reflow, synchronized Firefox's restored select with the documented reset behavior, and waited for lazy images before screenshot capture.
+- Verification: Pinned installation, build, core and external checks pass. Six contexts contain 96 source-matching sections; 21 guides carry 63 protected contracts; five skill contexts match their sources. All 44 missing/stale/duplicate fixtures are rejected. The full Windows browser suite passes 279 cases; a final overlapping Chromium capture rerun passes 25. All 72 new composition accessibility scans report zero violations/incomplete results for their scoped tags. Skill frontmatter and relocated whole-folder integrity checks pass. The implementing agent inspected 78 settled screenshots, with coverage recorded separately from automated stress states.
+- Evidence: reference/COMPOSITION-REVIEW.md and audit/composition-checks.json. The ignored inventory now records 124 areas: 70 TESTED, 21 PARTIAL, 6 UNTESTED, 22 GUIDANCE and 5 UNSUPPORTED; earlier statuses are preserved.
+- Limits: No new independent model trial, host-level skill discovery, actual browser zoom, native device/assistive-technology session, live proprietary import, approved translation or hosted Linux pixel run. Passing package checks do not establish model adherence or causal quality improvement. Changes remain local and uncommitted.
+
+## DS-052 — Theme override and rendered-state protection plan
+
+- UTC: 2026-11-30T18:22:41Z
+- Actor: Codex
+- Request: Fix the five verified gaps in override enforcement, normal-mode state contrast, consumer cascade integration, pseudo-background regression coverage and visual state review.
+- Plan: Add a consumer CSS guard with rejection fixtures and an explicit token customization route; exercise actual pointer/keyboard states and painted pseudo-element backgrounds; load real consumer styles after the library/theme; preserve the demonstrated failure as a negative fixture; publish a complete button state matrix across all designs/modes. Resolve incomplete contrast results explicitly and propagate the contract into portable guidance.
+- Verification: Pending clean installation, lint/unit checks, build/core/external checks, full browser suite and actual state-matrix screenshot inspection. Preserve Midnight/dark and earlier work; report finite supported checks and remaining limits.
+
+## DS-053 — Consumer override and rendered-state protections delivered
+
+- UTC: 2026-11-30T19:17:58.986Z
+- Actor: Codex
+- Plan reference: DS-052.
+- Change: Added PostCSS consumer paint enforcement, production-order consumer fixtures, actual normal/hover/held-press/keyboard-focus contrast checks and the dark-text/pseudo-background regression. Added the all-mode 224-cell button state comparison. Protected the contract in every generated design/Stitch guide and context.
+- Correction: Generic pattern/dialog button rules now exclude library buttons; removed the compensating private-variable rule from responsive CSS. Unknown contrast paint and component-matrix incomplete scan targets no longer silently pass.
+- Verification: Clean install, generation, core/external checks and dependency audit pass. All 26 guard cases pass. The 309-case Windows browser run records 308 passes and one transient WebKit font-diagnostic failure; all new protection cases pass. Five unchanged reruns passed; after an explicit diagnostic-completion wait before scanning, all 24 affected cases pass across three engines. The initial failure is retained in the receipt. Recorded 768 native-state and 672 preview-state measurements, three expected failing contrast regressions and explicit incomplete resolution. Inspected 16 theme panels plus four affected consumer dialogs. Guidance validates 84 standalone contracts and rejects 46 broken fixtures.
+- Evidence: reference/OVERRIDE-STATE-REVIEW.md and audit/override-state-checks.json. Ignored inventory adds O01–O05, totaling 129 areas: 74 TESTED, 22 PARTIAL, 6 UNTESTED, 22 GUIDANCE and 5 UNSUPPORTED.
+- Preservation and limits: Midnight/dark, canonical tokens and existing Linux baselines unchanged. Pinned PostCSS dev dependencies added. Static lint and supported paint fixtures do not certify arbitrary consuming apps, imagery or runtime styles. No new Linux/hosted, actual zoom, device/AT or live-tool evidence. Work remains local and uncommitted.
+
+## DS-054 — Complete accessibility scan policy plan
+
+- UTC: 2026-11-30T20:08:47Z
+- Actor: Codex
+- Request: Add missing WCAG 2.1 A checks and handle incomplete accessibility results consistently across the entire test suite; run tests and update the report.
+- Plan: Centralize WCAG A/AA scan scope and evidence handling; require zero violations and zero unresolved incomplete findings at every scan site. Preserve the default-rule crash regression. Add meaningful regressions proving the missing Label in Name rule runs and unknown or failed incomplete checks cannot pass. Investigate newly exposed findings rather than adding blanket exemptions. Update acceptance guidance, reports and the ignored inventory.
+- Verification: Pending clean pinned installation, generation/core/external checks, policy regressions and the complete three-engine browser suite. Preserve prior local changes, Midnight/dark and canonical design values. No commit or push requested.
+
+## DS-055 — Shared WCAG and incomplete-result acceptance delivered
+
+- UTC: 2026-11-30T21:02:39.566Z
+- Actor: Codex
+- Plan reference: DS-054.
+- Change: Centralized every browser accessibility scan, added WCAG 2.1 A and complete installed A/AA rule selection, retained default-rule ARIA regressions, and made unresolved incomplete findings fail consistently. Raw and reviewed evidence accompany every scan. Added scope/routing guards and negative fixtures without rule suppression.
+- Corrections: Replaced ambiguous square-button plus text with decorative SVG; bounded the Firefox vertical caption and added geometry assertions; gave named branding icon containers group semantics.
+- Verification: Clean install, build, core/external checks and 12 policy Node cases pass. Final Windows three-engine suite: 321 passed, zero failures/skips/flakes, including 12 policy cases. 381 accepted scan reviews have zero violations/unresolved findings; 1227 incomplete nodes have measured or inactive resolutions. All 21 expected negative rejections are separate. Inspected 30 element screenshots.
+- Evidence: reference/A11Y-SCAN-REVIEW.md and audit/accessibility-policy-checks.json; earlier override report links to the follow-up. The ignored inventory has 131 areas: 76 TESTED, 22 PARTIAL, 6 UNTESTED, 22 GUIDANCE and 5 UNSUPPORTED.
+- Limits: Installed automated rules and finite paint models are not complete WCAG conformance. Existing live-tool, real zoom, native device/AT, independent-user and current hosted Linux limits remain. Canonical designs/default and Linux baselines preserved; work is local and uncommitted.
+
+## DS-056 — Publish the reviewed design and accessibility changes
+
+- UTC: 2026-11-30T21:41:03.311Z
+- Actor: Codex
+- Request: Commit, push and merge the pending repository work after hosted verification, Linux visual checks and CodeQL pass; record results in the ignored verification inventory.
+- Scope: Publish the reviewed craft guidance, page compositions and portable skill, consumer paint/state protections, and shared WCAG/incomplete-result acceptance in DS-040 through DS-055. Preserve prior receipts as dated evidence and keep the local inventory excluded.
+- Verification before merge: Require successful checks for the final pull-request revision, inspect the Linux browser artifact including its visual comparisons, and verify CodeQL success. Fix actual failures before merging; do not weaken gates or silently accept new baselines.
+- Evidence at preparation: Clean installation/build/core/external checks and the 321-case Windows suite passed. These local results do not replace the pending hosted checks. Midnight/dark, canonical tokens and existing Linux baselines are preserved.
+- Publication record: The pull request, hosted run artifacts and the ignored inventory will record the tested head and merge result; no success is asserted in advance.

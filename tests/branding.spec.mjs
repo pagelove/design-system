@@ -1,5 +1,5 @@
 import {test, expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 import fs from 'node:fs';
 import {loadDesigns, readJSON} from '../scripts/designs.mjs';
 import {socialSVG, readMark, parseMark, iconSVG} from '../scripts/branding.mjs';
@@ -43,8 +43,9 @@ for (const design of designs) for (const mode of Object.keys(design.modes)) test
 test('identity preview: small icons, maskable safe area, accessibility and reflow', async ({page}, info) => {
   await page.goto('/examples/branding.html');
   await page.evaluate(() => document.fonts.ready);
-  const errors = await new AxeBuilder({page}).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
-  expect(errors.violations).toEqual([]);
+  await scanAccessibility(page);
+  await expect(page.getByRole('group',{name:'light browser background',exact:true})).toBeVisible();
+  await expect(page.getByRole('group',{name:'dark browser background',exact:true})).toBeVisible();
   const pixels = await page.evaluate(async () => {
     const image = new Image(); image.src = '/assets/identity/maskable-512.png'; await image.decode();
     const canvas = document.createElement('canvas'); canvas.width = canvas.height = 512;

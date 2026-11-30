@@ -20,6 +20,7 @@ The collection keeps editable sources alongside committed generated formats so c
 | [components/](../components/) | Authored dependency-free HTML, interaction and metadata helpers | Edit source; verify behavior. These are examples for integration, not a packaged framework library. |
 | [styles/](../styles/) | Shared CSS and generated theme layers | `app.css` is the multi-design entry point. Edit authored base/product/pattern/font rules as appropriate; theme, foundations, semantic, appearance, typography, profiles, defaults, designs and forced-color layers are generated. `library-components.css` is preserved reference CSS. |
 | [templates/](../templates/) | Shared guide and standalone-preview templates | Edit templates; rebuild their copies. |
+| [skills/pagelove-design/](../skills/pagelove-design/SKILL.md) | Optional portable agent entry point | Edit `SKILL.md`; rebuild its catalog, design contexts, license and notices from canonical sources. Copy the whole folder when installing. |
 | [docs/](README.md) | Authored guidance and current support contracts | Edit source documents; rebuild their copies in `llms-full.txt`. |
 | [examples/](../examples/README.md) | Runnable demonstrations and framework snippets | Most are authored. Gallery HTML, `design-catalog.js`, `workspace-dialog.js` and the branding preview are generated. |
 | [exports/](../exports/) | Portable outputs for the configured default | Regenerate. For a named design use its own `exports/`. Start with `manifest.json`. |

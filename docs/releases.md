@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add practical guidance for scoped copy and design refinement, evidence-backed claims, truthful interface states, localization and controlled visual review.
+- Include a compact craft contract in standalone design/Stitch guides, clarify how to supply full context, and validate guidance distribution with missing/stale-content regressions.
+- Reconcile collection aesthetic defaults with authorized customization and require every supporting context guide during validation, including responsive and accessibility guidance.
 - Add a content-specific responsive contract and required visual acceptance report for consuming agents.
 - Add opt-in layout classes and six interactive reference compositions, with component-level diagnostics and responsive/state regression cases. Existing design tokens, defaults and layout styles remain compatible; load styles/responsive.css explicitly to adopt the new compositions.
 

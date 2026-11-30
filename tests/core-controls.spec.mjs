@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 import fs from 'node:fs';
 const catalog=JSON.parse(fs.readFileSync('designs/index.json','utf8'));
 for(const design of catalog.designs)for(const mode of design.modes) {
@@ -24,7 +24,7 @@ for(const design of catalog.designs)for(const mode of design.modes) {
     await expect(page.locator(`[data-size="${size}"] svg`)).toHaveCSS('height',diameter+'px');
   }
   await expect(page.getByRole('button',{name:'Add item — in progress'})).toBeDisabled();
-  expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations).toEqual([]);
+  await scanAccessibility(page);
   await page.screenshot({path:info.outputPath('core-controls.png'),fullPage:true});
   await page.setViewportSize({width:320,height:900});
   await page.goto('/tests/fixtures/core-controls.html?'+query+'&dir=rtl&size=200&spacing=expanded');

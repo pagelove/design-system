@@ -14,6 +14,16 @@ Target WCAG 2.2 AA for the consuming application and evaluate complete tasks. Th
 
 Run automated checks where available, then inspect the actual task separately. Record build, environment, input path, result and limits. Missing screen-reader or device evidence stays pending rather than becoming a pass.
 
+## Shared automated scan gate
+
+All browser-suite axe scans use `tests/helpers/accessibility.mjs`. The shared WCAG scope includes A and AA tags for 2.0, 2.1 and 2.2, including `wcag21a` and its Label in Name check. The ARIA crash regression retains axe's default rule set while using the same acceptance gate. External validation compares the configured scope against every installed WCAG A/AA rule and rejects direct scanner calls, local tag filters, exclusions and rule suppression elsewhere in the test sources.
+
+Every scan saves its original result and a separate review containing the scope, page/state context, resolved findings and unresolved findings before asserting acceptance. Zero reported violations is required but is insufficient: unresolved incomplete findings also fail. A missing target, unsupported rule, unmeasurable paint or targetless incomplete result cannot pass silently.
+
+Supported button contrast incompletes are resolved through the rendered label/pseudo-background measurements. Ordinary solid text is checked per text run, including descendants; the measurement checks character occlusion and restores scroll positions after inspecting offscreen text. Both require 4.5:1 for active text, conservatively including large text. Disabled controls are recorded explicitly as inactive, not active contrast passes. Unknown image, filter, blend, opacity or generated-text paint remains unresolved. Two-stop button text gradients retain their documented finite 17-sample limitation. This is bounded paint analysis, not a general pixel-based proof for arbitrary artwork, shadows or layouts.
+
+The policy regressions deliberately test a visible/accessible-name mismatch, unknown and targetless incomplete results, unsupported gradients, poor descendant contrast, occlusion and the consumer button regression. Negative fixtures must fail acceptance; their recorded expected findings are not unresolved defects in the positive examples. Real findings must be corrected or investigated, never globally waived. These checks supplement the required manual acceptance below and do not certify an entire consuming application.
+
 The app layer imports styles/forced-colors.css, generated from the shared semantic role names. In forced colors, it maps text, surfaces, links, controls and focus to system colors instead of retaining a dark theme's pale text on a forced light canvas. Native choice controls retain their state; explicit contrast assertions complement screenshot review. Preserve this relative stylesheet import when copying base.css.
 
 ## Executable acceptance fixtures

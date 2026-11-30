@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
+import {scanAccessibility} from './helpers/accessibility.mjs';
 import fs from 'node:fs';
 const catalog=JSON.parse(fs.readFileSync('designs/index.json','utf8'));
 for(const design of catalog.designs)for(const mode of design.modes){
@@ -56,8 +56,7 @@ for(const design of catalog.designs)for(const mode of design.modes){
   await expect(page.getByRole('button',{name:'Next',exact:true})).toBeDisabled();
   await expect(page.getByRole('button',{name:'Next',exact:true})).toHaveCSS('opacity','0.55');
   await expect(page.locator('#page')).toHaveText('Page 2 of 2');
-  const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
-  expect(axe.violations).toEqual([]);
+  await scanAccessibility(page,{name:'patterns-accessibility'});
   for(const width of [320,768,1440]){
    await page.setViewportSize({width,height:1000});
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth)).toBe(true);
@@ -81,7 +80,7 @@ for(const design of catalog.designs)for(const mode of design.modes){
   await page.goto(`/examples/workspace.html?design=${design.id}&mode=${mode}`);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth)).toBe(true);
   await page.emulateMedia({forcedColors:'none'});
-  expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations).toEqual([]);
+  await scanAccessibility(page,{name:'workspace-accessibility'});
   expect(errors).toEqual([]);
  });
 }

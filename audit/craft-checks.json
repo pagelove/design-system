@@ -1,0 +1,155 @@
+{
+  "time": "2026-11-16T01:07:24.009Z",
+  "localReviewDate": "2026-11-15",
+  "scope": "Copy/design guidance and generated agent handoffs; no runtime or visual changes",
+  "baseCommit": "07541021014055b9b74c137e66fc74d05dcf0e2a",
+  "publication": "local uncommitted changes",
+  "platform": "win32",
+  "node": "v24.22.1",
+  "validation": {
+    "cleanInstall": "npm ci --ignore-scripts passed; zero reported vulnerabilities",
+    "build": "pass",
+    "core": "pass",
+    "external": "pass",
+    "generatedContextBundles": [
+      "designs/classic/llms-full.txt",
+      "designs/editorial/llms-full.txt",
+      "designs/forest/llms-full.txt",
+      "designs/invitation/llms-full.txt",
+      "designs/midnight/llms-full.txt",
+      "llms-full.txt"
+    ],
+    "generatedDesignAndStitchGuides": [
+      ".stitch/DESIGN.md",
+      ".stitch/dark.DESIGN.md",
+      "DESIGN.md",
+      "designs/classic/.stitch/DESIGN.md",
+      "designs/classic/.stitch/dark.DESIGN.md",
+      "designs/classic/.stitch/light.DESIGN.md",
+      "designs/classic/DESIGN.md",
+      "designs/editorial/.stitch/DESIGN.md",
+      "designs/editorial/.stitch/dark.DESIGN.md",
+      "designs/editorial/.stitch/light.DESIGN.md",
+      "designs/editorial/DESIGN.md",
+      "designs/forest/.stitch/DESIGN.md",
+      "designs/forest/.stitch/dark.DESIGN.md",
+      "designs/forest/.stitch/light.DESIGN.md",
+      "designs/forest/DESIGN.md",
+      "designs/invitation/.stitch/DESIGN.md",
+      "designs/invitation/.stitch/dark.DESIGN.md",
+      "designs/invitation/DESIGN.md",
+      "designs/midnight/.stitch/DESIGN.md",
+      "designs/midnight/.stitch/dark.DESIGN.md",
+      "designs/midnight/DESIGN.md"
+    ],
+    "stitchLint": [
+      {
+        "file": ".stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/classic/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/editorial/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/light.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/forest/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/midnight/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      },
+      {
+        "file": "designs/invitation/.stitch/dark.DESIGN.md",
+        "errors": 0,
+        "warnings": 103,
+        "infos": 1,
+        "acceptedWarnings": "Unused palette roles remain available for consuming apps."
+      }
+    ],
+    "unchangedRuntimeDesignAssetsAndDependencies": true,
+    "links": {
+      "result": "pass",
+      "authoredFiles": 18,
+      "localLinks": 158,
+      "anchors": 8
+    },
+    "privateSourceAndPathScan": "pass",
+    "inventory": {
+      "ignored": true,
+      "areas": 120,
+      "totals": {
+        "TESTED": 68,
+        "PARTIAL": 19,
+        "UNTESTED": 7,
+        "GUIDANCE": 21,
+        "UNSUPPORTED": 5
+      },
+      "localLinks": 409
+    }
+  },
+  "limits": [
+    "No new browser run or visual comparison; executable UI, styles, tokens and baselines did not change.",
+    "Five illustrative craft cases and the new agent criteria remain unrun; formatting/generation checks do not establish agent behavior or improved quality.",
+    "Live Stitch/Figma imports, translation review, devices, assistive technology and prior manual contrast gaps are not resolved by these documentation checks.",
+    "Private source material and its evaluations are not distributed or treated as collection test results."
+  ],
+  "logs": [
+    {
+      "file": "craft-install-20261115.log",
+      "sha256": "9200a1e95f15fd7cbd6578bbeb98e61c84415a9f2364fd622e9fd2631480191d"
+    },
+    {
+      "file": "craft-build-20261115.log",
+      "sha256": "927e96d323d70c3440eb5a307938d425c9fa2bde52600c7c300ab9f2f8b3f537"
+    },
+    {
+      "file": "craft-core-20261115.log",
+      "sha256": "6958c7d6644da20d8e2cb0bacea91e489a64aa7a8240302eb72739e24ef60ad0"
+    },
+    {
+      "file": "craft-external-20261115.log",
+      "sha256": "4d8d6babf14cc6371a7114df2ecbadb0b82af6f54a9b1a3b0a57c32f13ab94a4"
+    }
+  ]
+}

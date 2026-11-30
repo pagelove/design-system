@@ -83,6 +83,10 @@ Review **320, 375, 768, 1024, 1280 and 1768 CSS-pixel viewport widths**, plus ju
 
 At those widths, exercise populated screens, long realistic content, selection/bulk actions, empty/recovery states, detail/secondary views, edit forms, validation errors, open menus, and dialogs. Check each affected design/mode and actual localized content used by the app. Include negative/large amounts, longer dates and long labels without inventing impossible sample content merely to fit the layout.
 
+Record viewport **height** as well as width. Inspect the opening, meaningful middle sections and ending/footer at real viewport sizes, plus positions immediately before and after any sticky-header or scroll-driven change. A full-page capture helps judge sequence; also inspect viewport captures at those positions to detect obscured content, oversized empty regions and navigation collisions. Use a short landscape viewport when fixed/sticky controls could consume the reading area. A screenshot of the opening alone does not establish full-page acceptance.
+
+Follow an in-page link and keyboard focus into later sections. Sticky navigation must not cover its destination or focused controls; use appropriate scroll clearance and a narrow/short-screen fallback. Verify the reading order and emphasis after reflow, useful section pacing, media crop and text-overlay legibility, and a deliberate ending. Include unavailable-media and JavaScript-disabled states when the changed composition depends on either. This adds vertical coverage to the existing width/state matrix; it does not replace it.
+
 Acceptance requires:
 
 - No clipped text, overlapping controls or unintended horizontal overflow, including inside panels, menus and dialogs.
@@ -101,8 +105,10 @@ For enlarged text or a genuinely long translation, `allowLongLabels: true` permi
 
 Capture screenshots after fonts/content settle. **An agent or person must open and inspect the rendered screenshots.** Capturing them, producing a contact sheet, passing axe, or receiving a passing geometry result is not visual approval. Review both the overall composition and legible component detail; small thumbnails alone cannot establish text quality.
 
+For before/after comparisons, hold the browser, operating system, viewport, scale, fonts, content, design/mode and locale consistent where practical. Record fixture data, masks and motion suppression; do not hide the region being evaluated. Inspect meaningful differences before changing a baseline, and exercise the changed interaction separately. A screenshot match is evidence of similarity in those conditions, not proof of usability or visual quality. Record scanner rule scope and incomplete results separately; review unresolved contrast flags rather than counting them as passes.
+
 Exceptions must name the component, content, width/state, reason and evidence. Multiline editorial headings and deliberately composed game controls are valid candidates; neither exempts clipping, inaccessible focus or unreadable figures. Whole-word wrapping caused by a genuine translation/zoom constraint is different from a short label compressed beside an empty flexible track.
 
 ## Required consuming-agent report
 
-Copy [reference/responsive-acceptance-template.md](../reference/responsive-acceptance-template.md) into the consuming app's evidence. Report the build, browser/OS, design/mode, viewport **and container** widths, breakpoints, content/state, input/zoom settings, screenshot path, whether it was actually inspected, findings, fixes and remaining limits. Distinguish automated passes, captured images and visual inspection. Do not claim all widths, states, models, devices or demos were reviewed from a representative subset.
+Copy [reference/responsive-acceptance-template.md](../reference/responsive-acceptance-template.md) into the consuming app's evidence. Report the build, browser/OS, design/mode, viewport width **and height**, container width, breakpoints, section/scroll position, content/state, input/zoom settings, screenshot path, whether it was actually inspected, findings, fixes and remaining limits. Distinguish automated passes, captured images and visual inspection. Do not claim all widths, scroll positions, states, models, devices or demos were reviewed from a representative subset.

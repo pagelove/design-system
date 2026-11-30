@@ -1,12 +1,12 @@
 /* Opt-in app patterns. Unrelated tables, dialogs and tab implementations retain their styles. */
 .pattern-grid { display:grid; gap:var(--design-section-gap); overflow-wrap:anywhere; }
 .pattern-grid > section { padding:var(--design-panel-padding); background:var(--background-surface-regular); border-radius:var(--design-radius-card); min-width:0; }
-.pattern-grid button, [data-ds-tabs] [role=tab], .ds-select, .ds-textarea, .ds-dialog button {
+.pattern-grid button:not(.pl-button), [data-ds-tabs] [role=tab], .ds-select, .ds-textarea, .ds-dialog button:not(.pl-button) {
   font:inherit; min-height:44px; min-width:0; max-width:100%; padding:10px 14px;
   color:var(--text-regular); background:var(--background-surface-light); border:1px solid var(--border-strong);
   border-radius:var(--design-radius-input); white-space:normal; overflow-wrap:anywhere;
 }
-.pattern-grid button, [data-ds-tabs] [role=tab], .ds-dialog button { border-radius:var(--design-radius-button); }
+.pattern-grid button:not(.pl-button), [data-ds-tabs] [role=tab], .ds-dialog button:not(.pl-button) { border-radius:var(--design-radius-button); }
 .ds-textarea, .ds-select { display:block; width:100%; margin-block:8px 20px; }
 [data-ds-tabs] > [role=tablist] { display:flex; flex-wrap:wrap; gap:8px; }
 [data-ds-tabs] [aria-selected=true] { background:var(--button-strong-default); color:var(--button-strong-text); }
@@ -16,18 +16,18 @@
 .ds-notice { border:2px solid var(--border-strong); padding:16px; margin-block:16px; }
 .ds-notice p { margin-block-end:0; }
 .ds-dialog { color:var(--text-regular); background:var(--background-surface-light); max-width:min(560px,calc(100% - 32px)); border:2px solid var(--border-strong); padding:var(--design-panel-padding); border-radius:var(--design-radius-card); }
-.ds-dialog::backdrop { background:rgb(0 0 0 / .6); }
+.ds-dialog::backdrop { /* pagelove-paint-exception: neutral modal scrim over varied page surfaces */ background:rgb(0 0 0 / .6); }
 .ds-dialog form { display:flex; gap:16px; flex-wrap:wrap; }
 .ds-table-scroll { overflow:auto; max-width:100%; }
 .ds-table { border-collapse:collapse; width:100%; }
 .ds-table td, .ds-table th { text-align:start; padding:12px; border-block-end:1px solid var(--border-regular); overflow-wrap:anywhere; }
 .ds-table-controls { display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin-block:16px; }
-.pattern-grid button:enabled, [data-ds-tabs] [role=tab]:enabled, .ds-dialog button:enabled { cursor:pointer; }
-.pattern-grid button:enabled:hover, [data-ds-tabs] [role=tab]:hover, .ds-dialog button:enabled:hover { background:var(--background-neutral-hovered); }
-.pattern-grid button:enabled:active, [data-ds-tabs] [role=tab]:active, .ds-dialog button:enabled:active { background:var(--background-neutral-pressed); }
-[data-ds-tabs] button[aria-selected=true]:hover { background:var(--button-strong-hovered); }
-[data-ds-tabs] button[aria-selected=true]:active { background:var(--button-strong-pressed); }
-.pattern-grid :disabled, .ds-dialog button:disabled, .ds-select:disabled, .ds-textarea:disabled { opacity:.55; cursor:not-allowed; }
+.pattern-grid button:not(.pl-button):enabled, [data-ds-tabs] [role=tab]:enabled, .ds-dialog button:not(.pl-button):enabled { cursor:pointer; }
+.pattern-grid button:not(.pl-button):enabled:hover, [data-ds-tabs] [role=tab]:hover, .ds-dialog button:not(.pl-button):enabled:hover { background:var(--background-neutral-hovered); }
+.pattern-grid button:not(.pl-button):enabled:active, [data-ds-tabs] [role=tab]:active, .ds-dialog button:not(.pl-button):enabled:active { background:var(--background-neutral-pressed); }
+[data-ds-tabs] button:not(.pl-button)[aria-selected=true]:hover { background:var(--button-strong-hovered); }
+[data-ds-tabs] button:not(.pl-button)[aria-selected=true]:active { background:var(--button-strong-pressed); }
+.pattern-grid :disabled, .ds-dialog button:not(.pl-button):disabled, .ds-select:disabled, .ds-textarea:disabled { opacity:.55; cursor:not-allowed; }
 .ds-textarea[aria-invalid=true], .ds-select[aria-invalid=true] { border-color:var(--border-danger-strong); }
 @media (forced-colors:active) {
   [data-ds-tabs] [aria-selected=true] { outline:2px solid Highlight; }

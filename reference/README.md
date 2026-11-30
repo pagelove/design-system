@@ -6,6 +6,12 @@ These records explain what was reviewed, revised and verified at a particular po
 
 | Report | Scope |
 | --- | --- |
+| [Accessibility scan policy](A11Y-SCAN-REVIEW.md) | Complete installed WCAG A/AA rule scope, consistent incomplete-result acceptance and negative regressions |
+| [Consumer overrides and button states](OVERRIDE-STATE-REVIEW.md) | CSS guard, actual state contrast, consumer cascade regression and inspected all-mode state comparison |
+| [Page composition and agent delivery](COMPOSITION-REVIEW.md) | Purpose-led examples, imagery/motion rules, vertical visual acceptance and the portable skill package |
+| [Copy/design integration goals](CRAFT-GOALS-REVIEW.md) | Brief-led customization, complete context protection, task handoff and five isolated text trials with explicit limits |
+| [Copy/design integration completeness](CRAFT-INTEGRATION-REVIEW.md) | Source coverage, standalone guidance, persistent packaging checks and explicit behavioral limits |
+| [Copy and design guidance](CRAFT-REVIEW.md) | Scoped refinement, factual and state accuracy, localization, review evidence and generated handoffs |
 | [Responsive component behavior](RESPONSIVE-REVIEW.md) | Whole-group layouts, content wrapping, component diagnostics and actual screenshot acceptance |
 | [Crash-fix review](CRASH-FIX-REVIEW.md) | Browser-version safeguards, crash-trigger coverage, recovery steps and verification limits |
 | [Repository organization and README](REPOSITORY-REVIEW.md) | Onboarding, source ownership, navigation and contribution routes |
@@ -27,6 +33,11 @@ These records explain what was reviewed, revised and verified at a particular po
 
 ## Sources and evidence
 
+- [Imagery acceptance record](imagery-acceptance-template.md): asset origin, crop, accessible meaning and loading/failure review; starts unreviewed.
+- [Responsive acceptance record](responsive-acceptance-template.md): actual widths, heights, scroll positions, component states and inspected screenshots.
+- [Copy and design review cases](craft-review-cases.md): briefs and protocol for scope, evidence, uncertain outcomes and localization.
+- [Copy and design trial results](craft-trial-results.json): five isolated text outputs, predeclared criteria, reviewer observations and method limits.
+- [Content review record](content-review-template.md): optional state, evidence and translation handoff; starts unreviewed.
 - [Provenance](PROVENANCE.md): public sources, adaptations and attribution.
 - [Library inventory](library-inventory.json): observed public stories and variants.
 - [Agent evaluation](agent-evaluation.json): reproducible prompts and criteria; independent model outputs remain unrun.

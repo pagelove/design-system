@@ -57,6 +57,22 @@ Give the agent [AGENTS.md](AGENTS.md), [the design catalog](designs/catalog.json
 
 For Stitch, use the selected design's `.stitch/<mode>.DESIGN.md`. For other tools, start with its `exports/manifest.json` and the [format guide](docs/formats.md). Official Stitch lint passes; live Stitch/Figma imports remain unverified.
 
+Each design/Stitch guide includes compact copy and design rules. For a substantial copy or design assignment, also provide [craft](docs/craft.md) and [content](docs/content.md), or the selected design's `llms-full.txt`. A tool receiving only one file cannot be assumed to fetch the guides it mentions; paths in the guide are relative to the repository root.
+
+For an agent host that supports `SKILL.md` folders, optionally copy the entire [skills/pagelove-design](skills/pagelove-design/SKILL.md) folder into that host's skills directory. Keep its `references/` and license together. It includes generated guidance for every design and routes tasks to the appropriate sections. Runtime CSS, fonts and examples still come from this repository. Recopy the complete folder to update it; installing the entry file alone is insufficient. Other tools can continue using the guides and context bundles directly.
+
+After attaching those files, give the agent a concrete task, for example:
+
+```text
+Refine the attached collection screen in Forest dark.
+Keep its palette, content and working controls. Improve scanning and grouping.
+Use only the supplied product facts; identify anything uncertain.
+Implement the requested change, then report the states and widths you actually
+reviewed, remaining limits and the reason for any deliberate design departure.
+```
+
+Replace the design and scope with your actual request. A copy-only task can ask for revised text without requiring an app build. For a different visual direction, use the [customization workflow](docs/designs.md#refine-select-or-customize); selecting a design and redesigning one are different operations.
+
 ## Choose a design
 
 | Design | Character | Supported modes |
@@ -75,8 +91,12 @@ With no requested design, use the defaults in [designs/catalog.json](designs/cat
 | --- | --- |
 | Colors, typography, spacing and component guidance | [Documentation index](docs/README.md) |
 | Working overview, collection/detail and settings screens | [Workspace example](examples/workspace.html) |
+| Product, editorial and event page compositions | [Composition examples](examples/composition.html) and [selection guidance](docs/polish.md#page-composition-examples) |
 | Controls, forms, dialogs, tabs and recovery patterns | [Example index](examples/README.md) |
+| Button states and safe application overrides | [State matrix](examples/button-states.html) and [consumer contract](docs/components.md#consumer-overrides-and-state-acceptance) |
 | Responsive toolbars, action groups and metric grids | [Responsive guidance](docs/responsive.md) and [working examples](examples/responsive.html) |
+| Subject-specific copy and visual direction | [Copy and design craft](docs/craft.md) and [content guidance](docs/content.md) |
+| Imagery planning and full-page review | [Imagery record](reference/imagery-acceptance-template.md) and [responsive acceptance record](reference/responsive-acceptance-template.md) |
 | Tokens for code or design tools | Selected design's `exports/` and `tokens/`; [format contracts](docs/formats.md) |
 | Favicons, app icons, OG images and metadata | [Identity and sharing guide](docs/identity-and-sharing.md) |
 | Supported environments and verification limits | [Support contract](docs/support.md) |
@@ -101,6 +121,8 @@ npm run check:external
 ```
 
 Root `DESIGN.md`, `.stitch/`, `exports/` and generated tokens describe the configured default. Each design has its own complete outputs. Edit their sources rather than generated copies. The [repository map](docs/repository-map.md) explains ownership; [design authoring](docs/designs.md#add-a-design) covers adding a design.
+
+For application CSS, run `npm run check:overrides -- path/to/app.css`. Customize public semantic roles together; direct component paint can break hover/pressed states because buttons use pseudo-element backgrounds. The [consumer contract](docs/components.md#consumer-overrides-and-state-acceptance) explains allowed overrides and the required rendered-state checks. Repository consumers and guard regressions are also checked by `check:external` in CI.
 
 Before publishing an app, replace the sample identity and example.com URLs, rebuild, and check its hosted assets. To submit changes, follow [CONTRIBUTING.md](CONTRIBUTING.md), including browser checks for UI changes. [GitHub Actions](https://github.com/pagelove/design-system/actions/workflows/verify.yml) runs the full validation suite. [Review reports](reference/README.md) distinguish measured results from unverified environments.
 

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product composition · Pagelove</title>
+  <link rel="stylesheet" href="../styles/app.css"><link rel="stylesheet" href="composition.css">
+  <script defer src="design-catalog.js"></script><script defer src="selection.js"></script><script defer src="composition.js"></script>
+</head>
+<body class="composition">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="preview-tools" aria-label="Example controls"><div class="frame">
+    <p>Pagelove composition reference. Try the same layout in each design.</p>
+    <form hidden><label>Design<select name="design"></select></label><label>Mode<select name="mode"></select></label></form>
+    <noscript><p>The default design and sample content remain available. Interactive previews require JavaScript.</p></noscript>
+  </div></aside>
+  <header class="composition-nav"><div class="frame"><strong>Composition studies</strong><nav aria-label="Examples">
+    <a href="composition.html" data-composition-link aria-current="page">Product</a><a href="composition-editorial.html" data-composition-link>Editorial</a><a href="composition-invitation.html" data-composition-link>Invitation</a>
+  </nav></div></header>
+  <main id="main" class="frame" tabindex="-1">
+    <section class="opening" aria-labelledby="title">
+      <div><h1 id="title">Make room for reading</h1><p class="intro">A reading surface that gives the words, and the reader, enough space.</p><a class="action-link" href="#sample">Read the sample</a></div>
+      <div class="try-reading"><h2>Your reading size</h2><p>Change the sample below to see its text reflow without losing the story.</p>
+        <div id="reading-controls" hidden><label for="reading-size">Sample text size</label><select id="reading-size"><option value="100">100%</option><option value="125">125%</option><option value="200">200%</option></select><p id="reading-status" role="status">Changes apply to this sample and reset on reload.</p></div>
+        <noscript><p>The sample uses its default reading size.</p></noscript>
+      </div>
+    </section>
+    <section id="sample" class="sample-page" tabindex="-1" aria-labelledby="sample-title"><div class="sample-content">
+      <h2 id="sample-title">An afternoon in the reading room</h2><p>Illustrative reading sample</p>
+      <p>The table by the window has room for a notebook and an open book. A reader moves the chair toward the light, marks a passage, and starts again from the top of the page.</p>
+      <p>A useful reading surface makes that small adjustment possible. The words stay together, the lines have a comfortable measure, and the next paragraph follows without a new obstacle.</p>
+      <p>Increasing the text size changes the length of the page. It should not remove a sentence or turn the remaining space into a narrow column of word fragments.</p>
+    </div></section>
+    <section id="details" class="detail-grid" aria-labelledby="details-title">
+      <div><h2 id="details-title">The page follows the words</h2><p>The opening offers a working adjustment. The sample lets you inspect it. The explanation supplies context before the page ends with a useful next step.</p><p>Reading size is local to this preview. No account, saved preference or external service is connected.</p><a href="composition-editorial.html" data-composition-link>Explore the editorial layout</a></div>
+      <figure><img src="composition-path.svg" width="900" height="600" loading="lazy" alt=""><figcaption>Illustrative reading order: begin with the subject, explore the sample, then read the supporting detail. The diagram adds no information missing from this text.</figcaption></figure>
+    </section>
+  </main>
+  <footer id="ending"><div class="frame"><h2>Choose what your page needs</h2><p>Use this composition when trying the product helps explain it. For a task screen, start with the task itself.</p><a href="workspace.html" data-composition-link>Open the workspace example</a> · <a href="../docs/polish.md">Read the composition guidance</a></div></footer>
+</body></html>

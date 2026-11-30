@@ -1,0 +1,9 @@
+/* Loaded after app.css, as a consuming application would load its own CSS. */
+.consumer-actions { display:flex; flex-wrap:wrap; gap:1rem; padding-block:1rem; }
+.consumer-actions .pl-button { padding-inline:1.25rem; }
+.consumer-custom {
+  --button-regular-default:var(--background-surface-light);
+  --button-regular-hovered:var(--background-surface-regular);
+  --button-regular-pressed:var(--background-surface-strong);
+  --button-regular-text:var(--text-strong);
+}

@@ -1,0 +1,6 @@
+import {button,escapeHTML} from '../components/index.mjs';
+const appearances=['strong','regular','light','outlined','outlined-gradient','borderless','borderless-gradient'];
+const states={normal:'',hover:'is-hover',pressed:'is-pressed',focus:'is-focus'};
+const ordered=[...designCatalog.designs].sort((a,b)=>Number(b.id===designCatalog.defaultDesign)-Number(a.id===designCatalog.defaultDesign));
+document.querySelector('#state-matrix').innerHTML=ordered.flatMap(design=>design.modes.map(mode=>`<section class="state-theme" id="${design.id}-${mode}" data-design="${design.id}" data-theme="${mode}" aria-labelledby="title-${design.id}-${mode}"><h2 id="title-${design.id}-${mode}">${escapeHTML(design.name)} / ${mode}${design.id===designCatalog.defaultDesign&&mode===designCatalog.defaultMode?' · Default':''}</h2>${appearances.map(appearance=>`<div class="state-row" data-appearance="${appearance}"><h3>${appearance}</h3><div class="state-cells">${Object.entries(states).map(([state,cls])=>`<div class="state-cell" data-state="${state}"><span class="state-label">${state[0].toUpperCase()+state.slice(1)}</span>${button({appearance,label:'Save changes'}).replace('class="pl-button ',`class="pl-button ${cls} `)}</div>`).join('')}</div></div>`).join('')}</section>`)).join('');
+document.documentElement.dataset.ready='true';
