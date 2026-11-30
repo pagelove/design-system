@@ -570,3 +570,12 @@
 - Verification before merge: Require successful checks for the final pull-request revision, inspect the Linux browser artifact including its visual comparisons, and verify CodeQL success. Fix actual failures before merging; do not weaken gates or silently accept new baselines.
 - Evidence at preparation: Clean installation/build/core/external checks and the 321-case Windows suite passed. These local results do not replace the pending hosted checks. Midnight/dark, canonical tokens and existing Linux baselines are preserved.
 - Publication record: The pull request, hosted run artifacts and the ignored inventory will record the tested head and merge result; no success is asserted in advance.
+
+## DS-057 — Native export acceptance plan
+
+- UTC: 2026-11-30T22:54:02.3040486Z.
+- Actor: Codex.
+- Request: Fully test the partially tested and untested inventory items.
+- Plan: Compile and execute the root and five design Swift/Kotlin dictionaries on a hosted Ubuntu runner. Compare every emitted key/value and supported mode against each generated JSON export; retain compiler versions, source hashes and execution results. Add a dedicated read-only workflow and reusable validator. No native UI framework support is implied.
+- Scope: scripts/check-native.mjs, .github/workflows/native.yml and this audit log. Keep personal acceptance records and the verification inventory ignored. Use a test branch without creating contribution/security submissions.
+- Verification: Pending local syntax/preparation and existing generation/core/external checks, then actual hosted compiler execution. Preserve design values and browser baselines.
