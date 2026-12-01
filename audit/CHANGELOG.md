@@ -570,3 +570,58 @@
 - Verification before merge: Require successful checks for the final pull-request revision, inspect the Linux browser artifact including its visual comparisons, and verify CodeQL success. Fix actual failures before merging; do not weaken gates or silently accept new baselines.
 - Evidence at preparation: Clean installation/build/core/external checks and the 321-case Windows suite passed. These local results do not replace the pending hosted checks. Midnight/dark, canonical tokens and existing Linux baselines are preserved.
 - Publication record: The pull request, hosted run artifacts and the ignored inventory will record the tested head and merge result; no success is asserted in advance.
+
+## DS-057 — Native export acceptance plan
+
+- UTC: 2026-11-30T22:54:02.3040486Z.
+- Actor: Codex.
+- Request: Fully test the partially tested and untested inventory items.
+- Plan: Compile and execute the root and five design Swift/Kotlin dictionaries on a hosted Ubuntu runner. Compare every emitted key/value and supported mode against each generated JSON export; retain compiler versions, source hashes and execution results. Add a dedicated read-only workflow and reusable validator. No native UI framework support is implied.
+- Scope: scripts/check-native.mjs, .github/workflows/native.yml and this audit log. Keep personal acceptance records and the verification inventory ignored. Use a test branch without creating contribution/security submissions.
+- Verification: Pending local syntax/preparation and existing generation/core/external checks, then actual hosted compiler execution. Preserve design values and browser baselines.
+
+## DS-058 — Native acceptance result and documentation follow-up plan
+
+- Actor: Codex. UTC recorded in the compiler receipt for run 46531766972 (2026-11-30).
+- Plan reference: DS-057. Result: Hosted Swift 6.4.3 and Kotlin/JVM 2.4.21 with Java 17 compiled all six dictionaries and passed 18 executions comparing 6,498 runtime values to their JSON exports. The tested commit is cf661ba847a2e4181bc3646b09c5214b55aee6c9.
+- Evidence: https://github.com/pagelove/design-system/actions/runs/46531766972 (native-export-evidence artifact). Existing local build/core/external checks also passed. The separate hosted browser run is pending at this entry.
+- Follow-up plan before edits: Correct the obsolete uncompiled-format statement in docs/formats.md, describe how to run the native check, and regenerate dependent guidance. These are dictionary compilation/runtime checks, not SwiftUI/Compose integration, native unit conversion or device acceptance. No design or UI changes.
+
+## DS-059 — Native format documentation reconciled
+
+- UTC: 2026-11-30T23:10:33.5012028Z. Actor: Codex. Plan reference: DS-058.
+- Change: Corrected the uncompiled-dictionary statement, documented the executable acceptance command and its limits, and rebuilt all dependent LLM/skill contexts.
+- Verification: Build, core and external checks passed after the documentation change. The prior code revision's hosted Verify collection run 46531767074 passed all 321 browser cases, including the unchanged Linux visual baselines. No UI, canonical token, exported dictionary or browser-test input changed in this documentation batch.
+- Limits: This test branch is not merged. Private manual/external acceptance and independent-agent findings remain in the ignored verification inventory; they are not represented as universal support or accessibility conformance.
+
+## DS-060 — Consumer repair and gallery performance plan
+
+- UTC: 2026-12-01T15:29:00.456Z. Actor: Codex.
+- Request: Fix the four confirmed consumer defects and measured gallery loading concern; rerun affected tests and update private verification records.
+- Repository scope: profile cold throttled gallery loads; improve critical-resource discovery and defer offscreen work while retaining selected design, no-JavaScript content and existing appearance. Add focused loading/interaction regressions, regenerate the gallery and run build/core/external plus the full browser suite.
+- Consumer scope: explicitly revised copies of three independently generated demo apps correct fresh-navigation form restoration and dependent state; the original trial outputs/failures remain frozen. Repair the separate Invoicing header in its owning project and verify the actual hosted candidate if credentials permit. These are maintainer fixes, not new independent model trials.
+- Evidence: preserve before/after timings, hashes, screenshots and exact tested states in the ignored verification inventory/report. No token/default changes, baseline replacement or complete WCAG/device claim. Verification pending.
+
+## DS-061 — Gallery loading and consumer repair verification
+
+- UTC: 2026-12-01T15:57:09.594Z. Actor: Codex. Plan: DS-060.
+- Change: Generate a page-scoped canonical role stylesheet for the gallery; defer offscreen previews while keeping its first image eager. Added three-engine role/loading/no-script regressions. No theme values, default selection or baseline changes.
+- Verification: Build/core/external pass; 321 existing cases passed in the full run and all six new gallery cases passed in a focused rerun after correcting a WebKit keyboard-order harness assumption. The initial full run was 326 pass/one harness failure, preserved separately; no skips/flakes. Three matched cold/throttled pairs reduce median LCP from 4352 to 2148 ms and initial resource bytes by 40.2%, with unchanged CLS. Fully loaded before/after images at 375/1280 px are byte-identical and repaired captures were inspected.
+- Consumer follow-up: Three maintainer successor apps pass 111 base, 24 task and 21 extra restoration checks, plus 36 shared scans with zero violations/unresolved findings. Frozen independent outputs/failures remain preserved. Separate Invoicing source repair passes 39 layout, three keyboard and 12 unit checks; live completion remains blocked by unavailable credentials and intermittent provider failures.
+- Limits: Current changes remain uncommitted; no new hosted Linux pixel or CodeQL result. Actual bfcache returns were not observed; physical-device/AT and broader manual limits remain. Private details and exact receipts stay in the ignored verification inventory/report.
+
+## DS-062 — Publish native acceptance and gallery loading repairs
+
+- UTC: 2026-12-01T20:23:34.825Z. Actor: Codex.
+- Request: Commit, push and merge repository changes only after hosted CI, Linux visual comparisons and CodeQL pass; update the ignored inventory.
+- Scope: Publish DS-057 through DS-061 on the existing test branch. Include the already-inspected public gallery screenshots at 375 and 1280 CSS px (900 px viewport height, full page after loading fonts/previews) as review evidence. Their before/after bytes match; no new visual revision or baseline replacement. Private consumer outputs and local inventory stay excluded.
+- Gate: Require successful final-head collection verification, native export workflow and CodeQL checks. Inspect Linux browser artifacts and actual visual comparison results before merge; record tested/merged tree identity and later main checks in the ignored inventory. No gate result is asserted before it completes.
+- Existing evidence: Build/core/external passed; all 321 existing browser cases passed and six new gallery cases passed after a focused harness correction. The prior failed attempt remains recorded in DS-061. Actual hosted verification is pending.
+
+## DS-063 — Stabilize lazy-preview readiness in the hosted gallery test
+
+- UTC: 2026-12-01T20:37:00Z. Actor: Codex. Plan before edits.
+- Finding: PR run 46737503216 passed 326 cases but Firefox rejected decode() on the initially lazy Classic/light preview immediately after scrolling. Its trace records an HTTP 200 image response; the same-head push run passed all 327 cases. The test invoked decoding without first establishing that the browser had selected and loaded the lazy request.
+- Plan: Require the expected mode-specific source, complete current request and nonzero intrinsic width before decoding. Retain decoding, canonical-role checks, all accessibility gates and existing visual baselines; do not add arbitrary sleeps or swallow decode errors.
+- Verification: Run repeated three-engine gallery checks plus core/external validation, then require fresh hosted CI/native/CodeQL on the new final head. Preserve the failed run as historical evidence; no passing result is asserted yet.
+- Local result (2026-12-01T20:40:11.1678727Z): All 30 repeated gallery cases pass across Chromium, Firefox and WebKit (five repetitions of both cases per engine). Core and external validation pass. The current-mode source/readiness/decode assertions all remain enabled; hosted final-head verification is still required.
