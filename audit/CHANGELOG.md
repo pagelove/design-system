@@ -617,3 +617,11 @@
 - Scope: Publish DS-057 through DS-061 on the existing test branch. Include the already-inspected public gallery screenshots at 375 and 1280 CSS px (900 px viewport height, full page after loading fonts/previews) as review evidence. Their before/after bytes match; no new visual revision or baseline replacement. Private consumer outputs and local inventory stay excluded.
 - Gate: Require successful final-head collection verification, native export workflow and CodeQL checks. Inspect Linux browser artifacts and actual visual comparison results before merge; record tested/merged tree identity and later main checks in the ignored inventory. No gate result is asserted before it completes.
 - Existing evidence: Build/core/external passed; all 321 existing browser cases passed and six new gallery cases passed after a focused harness correction. The prior failed attempt remains recorded in DS-061. Actual hosted verification is pending.
+
+## DS-063 — Stabilize lazy-preview readiness in the hosted gallery test
+
+- UTC: 2026-12-01T20:37:00Z. Actor: Codex. Plan before edits.
+- Finding: PR run 46737503216 passed 326 cases but Firefox rejected decode() on the initially lazy Classic/light preview immediately after scrolling. Its trace records an HTTP 200 image response; the same-head push run passed all 327 cases. The test invoked decoding without first establishing that the browser had selected and loaded the lazy request.
+- Plan: Require the expected mode-specific source, complete current request and nonzero intrinsic width before decoding. Retain decoding, canonical-role checks, all accessibility gates and existing visual baselines; do not add arbitrary sleeps or swallow decode errors.
+- Verification: Run repeated three-engine gallery checks plus core/external validation, then require fresh hosted CI/native/CodeQL on the new final head. Preserve the failed run as historical evidence; no passing result is asserted yet.
+- Local result (2026-12-01T20:40:11.1678727Z): All 30 repeated gallery cases pass across Chromium, Firefox and WebKit (five repetitions of both cases per engine). Core and external validation pass. The current-mode source/readiness/decode assertions all remain enabled; hosted final-head verification is still required.

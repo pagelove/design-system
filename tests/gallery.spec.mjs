@@ -19,7 +19,12 @@ test('gallery keeps its loading budget and canonical roles in every mode',async(
     const card=page.locator('#'+design.id),tokens=JSON.parse(fs.readFileSync(`designs/${design.id}/exports/tokens.json`,'utf8')).resolved[mode];
     if(design.modes.length>1)await card.getByRole('radio',{name:mode==='light'?'Light':'Dark',exact:true}).check();
     await card.scrollIntoViewIfNeeded();
-    await card.locator('img').evaluate(img=>img.decode());
+    const preview=card.locator('img');
+    await expect(preview).toHaveAttribute('src',`../designs/${design.id}/previews/workspace-${mode}.png`);
+    // Scrolling starts a lazy request asynchronously. Wait for that selected
+    // request to load before decoding; a broken or stale preview must still fail.
+    await expect.poll(()=>preview.evaluate(img=>img.currentSrc===img.src&&img.complete&&img.naturalWidth>0)).toBe(true);
+    await preview.evaluate(img=>img.decode());
     const actual=await card.evaluate((el,keys)=>Object.fromEntries(keys.map(k=>[k,getComputedStyle(el).getPropertyValue('--'+k).trim()])),roles);
     for(const role of roles){
       const expected=role==='design-color-scheme'?mode:tokens[role];
