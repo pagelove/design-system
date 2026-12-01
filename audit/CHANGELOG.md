@@ -593,3 +593,27 @@
 - Change: Corrected the uncompiled-dictionary statement, documented the executable acceptance command and its limits, and rebuilt all dependent LLM/skill contexts.
 - Verification: Build, core and external checks passed after the documentation change. The prior code revision's hosted Verify collection run 46531767074 passed all 321 browser cases, including the unchanged Linux visual baselines. No UI, canonical token, exported dictionary or browser-test input changed in this documentation batch.
 - Limits: This test branch is not merged. Private manual/external acceptance and independent-agent findings remain in the ignored verification inventory; they are not represented as universal support or accessibility conformance.
+
+## DS-060 — Consumer repair and gallery performance plan
+
+- UTC: 2026-12-01T15:29:00.456Z. Actor: Codex.
+- Request: Fix the four confirmed consumer defects and measured gallery loading concern; rerun affected tests and update private verification records.
+- Repository scope: profile cold throttled gallery loads; improve critical-resource discovery and defer offscreen work while retaining selected design, no-JavaScript content and existing appearance. Add focused loading/interaction regressions, regenerate the gallery and run build/core/external plus the full browser suite.
+- Consumer scope: explicitly revised copies of three independently generated demo apps correct fresh-navigation form restoration and dependent state; the original trial outputs/failures remain frozen. Repair the separate Invoicing header in its owning project and verify the actual hosted candidate if credentials permit. These are maintainer fixes, not new independent model trials.
+- Evidence: preserve before/after timings, hashes, screenshots and exact tested states in the ignored verification inventory/report. No token/default changes, baseline replacement or complete WCAG/device claim. Verification pending.
+
+## DS-061 — Gallery loading and consumer repair verification
+
+- UTC: 2026-12-01T15:57:09.594Z. Actor: Codex. Plan: DS-060.
+- Change: Generate a page-scoped canonical role stylesheet for the gallery; defer offscreen previews while keeping its first image eager. Added three-engine role/loading/no-script regressions. No theme values, default selection or baseline changes.
+- Verification: Build/core/external pass; 321 existing cases passed in the full run and all six new gallery cases passed in a focused rerun after correcting a WebKit keyboard-order harness assumption. The initial full run was 326 pass/one harness failure, preserved separately; no skips/flakes. Three matched cold/throttled pairs reduce median LCP from 4352 to 2148 ms and initial resource bytes by 40.2%, with unchanged CLS. Fully loaded before/after images at 375/1280 px are byte-identical and repaired captures were inspected.
+- Consumer follow-up: Three maintainer successor apps pass 111 base, 24 task and 21 extra restoration checks, plus 36 shared scans with zero violations/unresolved findings. Frozen independent outputs/failures remain preserved. Separate Invoicing source repair passes 39 layout, three keyboard and 12 unit checks; live completion remains blocked by unavailable credentials and intermittent provider failures.
+- Limits: Current changes remain uncommitted; no new hosted Linux pixel or CodeQL result. Actual bfcache returns were not observed; physical-device/AT and broader manual limits remain. Private details and exact receipts stay in the ignored verification inventory/report.
+
+## DS-062 — Publish native acceptance and gallery loading repairs
+
+- UTC: 2026-12-01T20:23:34.825Z. Actor: Codex.
+- Request: Commit, push and merge repository changes only after hosted CI, Linux visual comparisons and CodeQL pass; update the ignored inventory.
+- Scope: Publish DS-057 through DS-061 on the existing test branch. Include the already-inspected public gallery screenshots at 375 and 1280 CSS px (900 px viewport height, full page after loading fonts/previews) as review evidence. Their before/after bytes match; no new visual revision or baseline replacement. Private consumer outputs and local inventory stay excluded.
+- Gate: Require successful final-head collection verification, native export workflow and CodeQL checks. Inspect Linux browser artifacts and actual visual comparison results before merge; record tested/merged tree identity and later main checks in the ignored inventory. No gate result is asserted before it completes.
+- Existing evidence: Build/core/external passed; all 321 existing browser cases passed and six new gallery cases passed after a focused harness correction. The prior failed attempt remains recorded in DS-061. Actual hosted verification is pending.
