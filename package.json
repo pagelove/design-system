@@ -12,7 +12,8 @@
     "serve": "node scripts/serve.mjs",
     "check:external": "node scripts/check-external.mjs",
     "check:overrides": "node scripts/check-overrides.mjs",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "test:visual:local": "playwright test --config=playwright.local-visual.config.mjs"
   },
   "engines": {
     "node": ">=22"
