@@ -25,7 +25,7 @@ npx playwright install
 npm run test:browser
 ```
 
-On Linux, browser installation may require `npx playwright install --with-deps`; CI uses the pinned container described in the [support contract](docs/support.md). Local Windows/macOS runs exercise browser tasks but do not execute the Linux-only pixel comparisons.
+On Linux, browser installation may require `npx playwright install --with-deps`; CI uses the pinned container described in the [support contract](docs/support.md). Local Windows/macOS runs exercise browser tasks but do not execute the Linux-only pixel comparisons. Windows also has a separate `npm run test:visual:local` command for the [responsive/composition/button-state baselines](tests/local-visual/README.md). Run it after changing those surfaces; inspect differences before deliberately updating their platform-specific images.
 
 After changing Playwright versions or pulling a change to its lockfile, repeat `npm ci --ignore-scripts` and `npx playwright install`. Previously downloaded browser builds do not satisfy a different runner version. Run the commands above sequentially: core and external checks can regenerate shared files.
 

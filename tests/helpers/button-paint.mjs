@@ -2,7 +2,8 @@
 // transparent background. Unknown paint must be reviewed, never counted as a pass.
 export function inspectButtonPaint(button) {
   const fail = reason => ({status:'unresolved',reason});
-  if (button.disabled || button.getAttribute('aria-disabled')==='true' || button.classList.contains('is-skeleton')) return {status:'inactive',reason:'Disabled/loading/skeleton controls are recorded separately from active text contrast.'};
+  // aria-disabled does not deactivate an href. Navigation links must still pass.
+  if (button.tagName==='BUTTON' && (button.disabled || button.getAttribute('aria-disabled')==='true' || button.classList.contains('is-skeleton'))) return {status:'inactive',reason:'Disabled/loading/skeleton controls are recorded separately from active text contrast.'};
   const rgba = css => {
     if (!CSS.supports('color',css)) throw new Error('Unsupported color: '+css);
     const context=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
@@ -122,7 +123,7 @@ export async function resolveContrastIncompletes(page, scan) {
     try{
       const target=page.locator(node.target[0]);
       if(await target.count()!==1){unresolved.push({rule:rule.id,target:node.target,reason:'Target is missing or ambiguous'});continue;}
-      const button=target.locator('xpath=ancestor-or-self::button[contains(concat(" ",normalize-space(@class)," ")," pl-button ")][1]');
+      const button=target.locator('xpath=ancestor-or-self::*[(self::button or self::a[@href]) and contains(concat(" ",normalize-space(@class)," ")," pl-button ")][1]');
       result=await button.count()===1?await settledButtonPaint(button):await target.evaluate(inspectSolidTextPaint);
     }catch(error){result={status:'unresolved',reason:error.message};}
     const record={rule:rule.id,target:node.target,result};
